@@ -1,0 +1,217 @@
+# Default values for churn-prediction
+# This is a YAML-formatted file.
+
+# Global settings
+global:
+  environment: production
+  imageRegistry: ""
+  imagePullSecrets: []
+
+# API Service Configuration
+api:
+  enabled: true
+  replicaCount: 2
+  
+  image:
+    repository: churn-prediction-api
+    tag: "latest"
+    pullPolicy: IfNotPresent
+  
+  service:
+    type: ClusterIP
+    port: 8000
+    targetPort: 8000
+  
+  resources:
+    limits:
+      cpu: 1000m
+      memory: 2Gi
+    requests:
+      cpu: 250m
+      memory: 512Mi
+  
+  autoscaling:
+    enabled: true
+    minReplicas: 2
+    maxReplicas: 10
+    targetCPUUtilizationPercentage: 70
+    targetMemoryUtilizationPercentage: 80
+  
+  env:
+    - name: MODEL_PATH
+      value: "/app/data/processed/churn_model.joblib"
+    - name: LOG_LEVEL
+      value: "INFO"
+  
+  livenessProbe:
+    httpGet:
+      path: /health
+      port: 8000
+    initialDelaySeconds: 30
+    periodSeconds: 10
+  
+  readinessProbe:
+    httpGet:
+      path: /health
+      port: 8000
+    initialDelaySeconds: 5
+    periodSeconds: 5
+  
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+
+# Dashboard Service Configuration
+dashboard:
+  enabled: true
+  replicaCount: 1
+  
+  image:
+    repository: churn-prediction-dashboard
+    tag: "latest"
+    pullPolicy: IfNotPresent
+  
+  service:
+    type: ClusterIP
+    port: 8501
+    targetPort: 8501
+  
+  resources:
+    limits:
+      cpu: 500m
+      memory: 1Gi
+    requests:
+      cpu: 100m
+      memory: 256Mi
+  
+  autoscaling:
+    enabled: false
+    minReplicas: 1
+    maxReplicas: 3
+    targetCPUUtilizationPercentage: 80
+  
+  env:
+    - name: API_URL
+      value: "http://churn-prediction-api:8000"
+
+# Ingress Configuration
+ingress:
+  enabled: true
+  className: nginx
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+    nginx.ingress.kubernetes.io/proxy-body-size: "50m"
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+  
+  hosts:
+    - host: churn-api.example.com
+      paths:
+        - path: /
+          pathType: Prefix
+          service: api
+    - host: churn-dashboard.example.com
+      paths:
+        - path: /
+          pathType: Prefix
+          service: dashboard
+  
+  tls:
+    - secretName: churn-tls
+      hosts:
+        - churn-api.example.com
+        - churn-dashboard.example.com
+
+# MLflow Configuration
+mlflow:
+  enabled: true
+  replicaCount: 1
+  
+  image:
+    repository: ghcr.io/mlflow/mlflow
+    tag: "v2.9.2"
+    pullPolicy: IfNotPresent
+  
+  service:
+    type: ClusterIP
+    port: 5000
+  
+  persistence:
+    enabled: true
+    storageClass: ""
+    size: 10Gi
+
+# Database Configuration
+postgresql:
+  enabled: false
+  auth:
+    database: churn
+    username: churn_user
+    password: ""
+    existingSecret: ""
+  primary:
+    persistence:
+      enabled: true
+      size: 10Gi
+
+# Redis Configuration (for caching)
+redis:
+  enabled: false
+  auth:
+    enabled: false
+  master:
+    persistence:
+      enabled: true
+      size: 1Gi
+
+# Model Storage (PVC)
+modelStorage:
+  enabled: true
+  storageClass: ""
+  accessMode: ReadWriteMany
+  size: 5Gi
+  mountPath: /app/data
+
+# Secrets Configuration
+secrets:
+  create: true
+  azureStorageConnectionString: ""
+  azureSqlConnectionString: ""
+  mlflowTrackingUri: ""
+
+# Service Account
+serviceAccount:
+  create: true
+  annotations: {}
+  name: ""
+
+# Pod Security Context
+podSecurityContext:
+  fsGroup: 1000
+
+# Container Security Context
+securityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  readOnlyRootFilesystem: false
+  allowPrivilegeEscalation: false
+
+# Network Policy
+networkPolicy:
+  enabled: true
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels:
+              name: ingress-nginx
+  egress:
+    - to:
+        - ipBlock:
+            cidr: 0.0.0.0/0
+
+# Prometheus Monitoring
+monitoring:
+  enabled: true
+  serviceMonitor:
+    enabled: true
+    interval: 30s
+    scrapeTimeout: 10s

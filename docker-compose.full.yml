@@ -1,0 +1,211 @@
+# Docker Compose - Full Stack Deployment
+# =======================================
+# Deploys: API, Dashboard, Airflow, PostgreSQL, Redis
+#
+# Usage:
+#   docker-compose -f docker-compose.full.yml up -d
+#
+# Services:
+#   - API: http://localhost:8000
+#   - Dashboard: http://localhost:8501
+#   - Airflow: http://localhost:8080
+
+version: '3.8'
+
+x-common-env: &common-env
+  PYTHONPATH: /app
+  PYTHONUNBUFFERED: 1
+  DATA_PATH: /app/data
+  MODEL_PATH: /app/data/processed/churn_model.joblib
+
+services:
+  # ===========================================
+  # FastAPI Prediction Service
+  # ===========================================
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: churn-api
+    ports:
+      - "8000:8000"
+    environment:
+      <<: *common-env
+      API_HOST: 0.0.0.0
+      API_PORT: 8000
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # Streamlit Dashboard
+  # ===========================================
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile.dashboard
+    container_name: churn-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      <<: *common-env
+      API_URL: http://api:8000
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # PostgreSQL Database (for Airflow & App)
+  # ===========================================
+  postgres:
+    image: postgres:15-alpine
+    container_name: churn-postgres
+    environment:
+      POSTGRES_USER: churn_user
+      POSTGRES_PASSWORD: churn_password
+      POSTGRES_DB: churn_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infrastructure/init.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U churn_user -d churn_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # Redis (for caching and Airflow)
+  # ===========================================
+  redis:
+    image: redis:7-alpine
+    container_name: churn-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # Airflow Webserver
+  # ===========================================
+  airflow-webserver:
+    image: apache/airflow:2.8.0-python3.10
+    container_name: churn-airflow-webserver
+    command: webserver
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__SQL_ALCHEMY_CONN: postgresql+psycopg2://churn_user:churn_password@postgres/churn_db
+      AIRFLOW__CORE__FERNET_KEY: ''
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+      AIRFLOW__WEBSERVER__EXPOSE_CONFIG: 'true'
+      AIRFLOW_VAR_DATA_PATH: /opt/airflow/data
+      AIRFLOW_VAR_MODEL_PATH: /opt/airflow/data/processed/churn_model.joblib
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./data:/opt/airflow/data
+      - ./src:/opt/airflow/src
+    depends_on:
+      postgres:
+        condition: service_healthy
+      airflow-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # Airflow Scheduler
+  # ===========================================
+  airflow-scheduler:
+    image: apache/airflow:2.8.0-python3.10
+    container_name: churn-airflow-scheduler
+    command: scheduler
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__SQL_ALCHEMY_CONN: postgresql+psycopg2://churn_user:churn_password@postgres/churn_db
+      AIRFLOW__CORE__FERNET_KEY: ''
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./airflow/logs:/opt/airflow/logs
+      - ./data:/opt/airflow/data
+      - ./src:/opt/airflow/src
+    depends_on:
+      postgres:
+        condition: service_healthy
+      airflow-init:
+        condition: service_completed_successfully
+    restart: unless-stopped
+    networks:
+      - churn-network
+
+  # ===========================================
+  # Airflow Init (DB migration & user creation)
+  # ===========================================
+  airflow-init:
+    image: apache/airflow:2.8.0-python3.10
+    container_name: churn-airflow-init
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username admin \
+          --password admin \
+          --firstname Admin \
+          --lastname User \
+          --role Admin \
+          --email admin@example.com || true
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__SQL_ALCHEMY_CONN: postgresql+psycopg2://churn_user:churn_password@postgres/churn_db
+      AIRFLOW__CORE__FERNET_KEY: ''
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - churn-network
+
+# ===========================================
+# Volumes
+# ===========================================
+volumes:
+  postgres_data:
+  redis_data:
+
+# ===========================================
+# Networks
+# ===========================================
+networks:
+  churn-network:
+    driver: bridge

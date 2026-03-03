@@ -1,0 +1,501 @@
+student_id,attendance_rate,gpa,absence_days,failed_subjects,family_income,parent_education,distance_to_school,has_internet,social_status,grade_level,governorate,school_type,dropout
+STU_00000,92.5,3.24,6,2,Low,Primary,4.2,1,Stable,10,Aswan,Public,0
+STU_00001,82.9,4.0,11,1,Low,Secondary,6.8,0,Stable,1,Luxor,Public,0
+STU_00002,94.7,1.38,8,1,High,University,5.6,1,Orphan,8,Aswan,Public,0
+STU_00003,100.0,2.95,10,1,Low,None,0.6,0,Orphan,4,Other,Azhari,0
+STU_00004,81.5,1.98,9,1,High,University,9.4,1,Stable,10,Giza,Public,0
+STU_00005,81.5,2.11,10,1,High,Secondary,1.4,1,Stable,8,Aswan,Public,0
+STU_00006,100.0,2.03,5,0,Medium,Secondary,1.2,1,Stable,6,Luxor,Public,0
+STU_00007,96.5,1.81,7,3,Low,Secondary,0.2,1,Stable,11,Cairo,Public,0
+STU_00008,78.0,2.54,14,2,Low,None,2.0,1,Divorced,9,Alexandria,Public,0
+STU_00009,93.1,1.84,7,0,Medium,None,0.3,1,Stable,11,Giza,Public,0
+STU_00010,78.0,2.72,11,2,Low,Secondary,0.9,0,Stable,4,Luxor,Public,1
+STU_00011,78.0,2.46,10,0,Low,Primary,1.1,1,Divorced,2,Other,Private,1
+STU_00012,88.6,2.31,7,2,Medium,University,5.0,1,Orphan,2,Other,Public,0
+STU_00013,56.3,1.77,4,1,High,Secondary,6.3,1,Stable,5,Other,Public,1
+STU_00014,59.1,2.04,7,1,Medium,None,1.1,1,Stable,10,Giza,Private,1
+STU_00015,76.6,3.1,12,0,Low,Secondary,5.9,0,Stable,9,Aswan,Public,0
+STU_00016,69.8,2.9,8,1,Medium,Primary,5.8,1,Stable,12,Giza,Public,0
+STU_00017,89.7,1.72,14,2,Low,Secondary,4.3,1,Single Parent,3,Other,Public,0
+STU_00018,71.4,2.58,9,1,Low,Secondary,0.5,0,Divorced,8,Luxor,Public,0
+STU_00019,63.8,3.1,10,1,High,University,3.5,1,Divorced,4,Alexandria,Public,0
+STU_00020,100.0,1.16,15,2,Low,University,8.7,1,Stable,6,Alexandria,Public,1
+STU_00021,81.6,2.93,8,0,Low,Secondary,3.4,1,Divorced,10,Giza,Public,1
+STU_00022,86.0,1.97,15,2,Low,Secondary,1.2,1,Stable,6,Other,Public,0
+STU_00023,63.6,2.96,11,1,High,University,2.1,0,Stable,3,Cairo,Public,0
+STU_00024,76.8,1.89,12,1,Medium,Primary,3.1,1,Stable,5,Giza,Public,0
+STU_00025,86.7,1.06,6,1,Medium,None,2.1,1,Stable,12,Other,Private,0
+STU_00026,67.7,1.2,20,0,Medium,Primary,0.4,1,Divorced,3,Aswan,Azhari,0
+STU_00027,90.6,2.54,14,0,Low,Primary,1.1,1,Stable,11,Alexandria,Private,0
+STU_00028,76.0,2.71,9,0,Medium,Secondary,4.9,0,Stable,11,Alexandria,Public,0
+STU_00029,80.6,1.78,9,1,Low,Secondary,5.9,0,Stable,1,Alexandria,Public,0
+STU_00030,76.0,3.01,6,1,Low,Secondary,0.4,1,Stable,7,Cairo,Public,0
+STU_00031,100.0,1.17,19,1,Medium,None,9.1,1,Stable,4,Other,Public,0
+STU_00032,84.8,2.45,11,0,High,Secondary,1.2,1,Stable,7,Other,Public,0
+STU_00033,69.1,1.53,13,0,Low,Primary,3.3,0,Divorced,3,Other,Public,0
+STU_00034,97.3,1.98,19,1,Low,Secondary,4.2,1,Stable,12,Other,Public,0
+STU_00035,66.7,2.54,7,1,Low,Secondary,5.0,1,Stable,11,Cairo,Public,0
+STU_00036,88.1,1.81,6,1,Low,Primary,8.7,1,Stable,5,Luxor,Azhari,0
+STU_00037,55.6,2.19,8,2,High,None,1.1,0,Divorced,5,Giza,Public,1
+STU_00038,65.1,3.31,9,1,Medium,None,5.9,1,Stable,2,Giza,Public,0
+STU_00039,88.0,2.04,11,2,Medium,University,0.4,1,Stable,11,Other,Public,0
+STU_00040,96.1,3.17,6,1,Medium,University,3.7,1,Stable,10,Aswan,Public,0
+STU_00041,87.6,1.6,12,0,Low,Secondary,4.1,1,Stable,12,Alexandria,Public,0
+STU_00042,83.3,2.92,7,2,Medium,None,3.4,1,Stable,2,Cairo,Public,0
+STU_00043,80.5,3.65,8,0,Medium,Secondary,0.9,1,Divorced,4,Aswan,Public,0
+STU_00044,62.8,0.52,2,0,Medium,Secondary,6.2,1,Stable,4,Aswan,Private,1
+STU_00045,74.2,1.86,8,0,High,University,0.6,0,Stable,4,Other,Private,0
+STU_00046,78.1,2.96,2,2,Medium,None,0.2,1,Divorced,6,Cairo,Azhari,0
+STU_00047,100.0,2.34,11,1,Low,None,3.8,0,Stable,2,Giza,Private,0
+STU_00048,90.2,2.8,9,0,High,Secondary,1.9,1,Stable,6,Alexandria,Public,0
+STU_00049,58.6,2.02,10,3,Low,Primary,5.7,1,Stable,7,Giza,Public,1
+STU_00050,89.9,2.57,6,3,Low,Primary,1.5,1,Stable,11,Aswan,Public,0
+STU_00051,79.2,2.38,8,1,Low,None,0.6,1,Stable,10,Alexandria,Public,0
+STU_00052,74.8,3.43,7,0,Low,Secondary,5.4,0,Stable,3,Luxor,Public,0
+STU_00053,94.2,2.7,19,0,Medium,University,2.4,1,Orphan,11,Aswan,Private,1
+STU_00054,100.0,2.77,12,0,Medium,University,0.6,1,Single Parent,12,Giza,Public,0
+STU_00055,99.0,2.17,14,1,High,Secondary,3.8,0,Stable,8,Giza,Public,0
+STU_00056,72.4,2.11,10,1,Medium,Secondary,2.1,1,Stable,2,Other,Public,0
+STU_00057,80.4,2.15,14,6,Medium,None,2.8,0,Stable,11,Giza,Azhari,1
+STU_00058,90.0,2.82,12,0,Low,Secondary,1.9,1,Divorced,8,Cairo,Public,0
+STU_00059,99.6,2.16,7,0,Low,Primary,5.3,1,Stable,11,Aswan,Private,0
+STU_00060,77.8,2.73,9,0,Medium,Secondary,5.3,0,Stable,5,Alexandria,Private,0
+STU_00061,82.2,4.0,5,0,Medium,Primary,3.7,1,Divorced,2,Giza,Azhari,0
+STU_00062,68.4,3.2,11,2,High,Primary,0.3,0,Divorced,7,Other,Private,0
+STU_00063,67.1,2.24,14,0,Low,None,5.5,0,Divorced,2,Other,Private,1
+STU_00064,97.2,3.46,8,2,Low,Primary,3.3,0,Stable,6,Giza,Public,0
+STU_00065,100.0,2.17,13,1,Medium,None,3.6,1,Divorced,10,Cairo,Public,0
+STU_00066,83.9,0.87,13,0,Low,Primary,1.4,1,Orphan,3,Other,Public,0
+STU_00067,100.0,1.69,10,1,Low,University,6.3,1,Stable,9,Alexandria,Public,0
+STU_00068,90.4,1.0,8,2,Medium,Secondary,3.9,0,Stable,3,Aswan,Azhari,1
+STU_00069,75.3,2.22,9,0,Low,Secondary,0.4,0,Stable,11,Luxor,Public,0
+STU_00070,90.4,2.51,9,0,Medium,University,1.6,1,Single Parent,12,Cairo,Private,0
+STU_00071,100.0,3.84,7,0,Low,University,6.5,1,Stable,12,Other,Public,0
+STU_00072,84.5,2.76,7,1,Low,Secondary,0.1,1,Stable,3,Aswan,Public,1
+STU_00073,100.0,2.32,11,0,Low,University,9.8,0,Stable,5,Luxor,Azhari,1
+STU_00074,45.7,3.16,11,2,High,Primary,3.4,1,Divorced,7,Giza,Public,0
+STU_00075,97.3,0.73,9,1,Low,Primary,3.0,1,Stable,8,Giza,Public,0
+STU_00076,86.3,2.69,10,0,Medium,Secondary,0.9,1,Stable,12,Alexandria,Public,0
+STU_00077,80.5,3.12,9,0,Low,Secondary,0.9,1,Stable,11,Luxor,Public,0
+STU_00078,86.4,1.32,11,2,Medium,Secondary,8.5,0,Single Parent,7,Giza,Public,0
+STU_00079,55.2,3.42,11,1,Low,Primary,1.1,1,Stable,9,Giza,Public,1
+STU_00080,81.7,2.77,13,0,Medium,None,4.5,1,Stable,5,Other,Public,0
+STU_00081,90.4,2.17,17,1,Medium,Secondary,1.5,1,Divorced,10,Alexandria,Private,0
+STU_00082,100.0,3.01,7,0,High,None,0.4,1,Stable,11,Aswan,Private,0
+STU_00083,77.2,4.0,8,4,Low,Secondary,0.0,1,Single Parent,3,Giza,Public,0
+STU_00084,72.9,2.65,10,1,Low,Secondary,2.4,1,Stable,6,Cairo,Public,1
+STU_00085,77.5,2.7,8,5,Low,Secondary,11.2,0,Stable,5,Cairo,Private,1
+STU_00086,98.7,2.13,13,1,High,University,1.4,1,Stable,12,Aswan,Public,0
+STU_00087,89.9,1.82,8,0,Medium,University,1.3,1,Stable,4,Luxor,Public,0
+STU_00088,77.1,3.16,12,2,Medium,Secondary,1.3,1,Stable,12,Alexandria,Public,0
+STU_00089,92.7,1.82,9,4,Low,Secondary,2.2,1,Stable,2,Other,Private,0
+STU_00090,86.5,2.56,7,2,Low,Secondary,1.7,0,Divorced,7,Cairo,Public,0
+STU_00091,99.5,2.12,7,1,Low,Primary,6.4,1,Stable,5,Cairo,Public,1
+STU_00092,74.5,2.88,12,0,High,None,2.1,1,Stable,4,Aswan,Public,0
+STU_00093,80.1,2.77,11,2,Medium,Primary,2.1,0,Stable,12,Luxor,Public,0
+STU_00094,79.1,3.33,18,2,High,Secondary,0.4,1,Single Parent,8,Luxor,Public,0
+STU_00095,63.0,2.09,13,0,Low,Secondary,12.2,0,Stable,9,Aswan,Public,0
+STU_00096,89.4,2.28,17,0,Medium,University,0.9,1,Stable,9,Cairo,Private,0
+STU_00097,88.9,1.72,7,0,Medium,Primary,0.2,1,Stable,3,Alexandria,Azhari,0
+STU_00098,85.1,2.14,11,1,Low,None,3.3,1,Stable,3,Cairo,Public,0
+STU_00099,81.5,2.8,8,1,High,University,2.7,1,Stable,5,Luxor,Public,0
+STU_00100,63.8,3.11,13,0,High,None,1.6,1,Single Parent,5,Other,Public,1
+STU_00101,78.7,1.76,13,2,High,Secondary,1.6,1,Stable,10,Cairo,Private,0
+STU_00102,79.9,3.2,12,1,Medium,Secondary,4.6,1,Orphan,2,Alexandria,Private,0
+STU_00103,73.0,3.58,11,1,Low,Secondary,0.7,1,Stable,1,Giza,Public,0
+STU_00104,82.6,2.83,11,0,Low,None,5.1,1,Stable,8,Cairo,Public,0
+STU_00105,91.1,4.0,7,0,High,None,3.1,0,Single Parent,3,Aswan,Private,0
+STU_00106,100.0,1.88,11,1,Low,None,1.6,1,Stable,1,Giza,Public,0
+STU_00107,87.6,1.5,7,1,Medium,Secondary,1.8,0,Single Parent,1,Aswan,Public,0
+STU_00108,88.9,1.08,11,1,Medium,Secondary,0.9,1,Stable,11,Aswan,Public,1
+STU_00109,83.9,3.7,12,1,Medium,Primary,4.2,1,Single Parent,2,Aswan,Public,0
+STU_00110,56.2,3.02,9,3,High,Secondary,2.2,1,Stable,6,Cairo,Public,0
+STU_00111,84.6,2.46,6,1,Low,University,1.2,1,Stable,6,Luxor,Private,0
+STU_00112,85.9,2.72,12,1,Low,None,2.7,1,Stable,3,Giza,Public,0
+STU_00113,100.0,1.6,8,1,Low,Secondary,16.4,1,Stable,12,Alexandria,Public,0
+STU_00114,82.1,4.0,7,0,Medium,Secondary,1.7,0,Stable,4,Luxor,Public,0
+STU_00115,89.5,2.6,7,1,Low,Primary,7.6,0,Stable,12,Cairo,Public,1
+STU_00116,84.5,2.59,4,1,Low,Primary,1.3,0,Stable,2,Aswan,Public,0
+STU_00117,67.5,3.08,7,0,High,Secondary,0.2,1,Stable,2,Alexandria,Public,0
+STU_00118,100.0,2.88,14,0,High,University,0.7,0,Divorced,7,Giza,Private,0
+STU_00119,96.3,2.68,10,0,Low,University,1.6,1,Stable,1,Luxor,Public,0
+STU_00120,96.9,1.87,8,1,Low,Secondary,0.7,1,Stable,7,Other,Public,0
+STU_00121,71.4,2.88,10,2,High,Secondary,0.0,0,Stable,12,Luxor,Public,0
+STU_00122,100.0,4.0,10,1,Low,Primary,7.4,1,Stable,12,Alexandria,Public,0
+STU_00123,64.0,3.58,7,1,Low,Secondary,5.6,1,Stable,1,Cairo,Private,0
+STU_00124,93.8,3.77,5,0,Low,Secondary,4.1,0,Stable,6,Giza,Public,0
+STU_00125,100.0,2.09,13,3,Medium,Primary,0.6,1,Single Parent,3,Alexandria,Azhari,0
+STU_00126,70.1,1.71,16,2,Low,Secondary,0.4,1,Divorced,8,Aswan,Public,0
+STU_00127,76.5,2.4,9,0,High,Secondary,0.2,1,Stable,6,Giza,Private,0
+STU_00128,86.5,2.54,10,1,Medium,Primary,3.9,1,Stable,11,Luxor,Public,0
+STU_00129,77.4,3.38,10,0,Medium,University,7.9,1,Stable,2,Alexandria,Public,0
+STU_00130,61.7,1.15,5,1,Low,None,1.7,1,Stable,8,Luxor,Public,1
+STU_00131,86.0,3.72,6,0,Medium,Primary,0.4,0,Stable,5,Luxor,Public,0
+STU_00132,69.1,2.37,8,0,Medium,None,2.2,1,Stable,8,Luxor,Private,0
+STU_00133,92.1,2.16,10,2,Medium,University,1.3,1,Stable,8,Cairo,Private,0
+STU_00134,71.2,1.69,9,2,Medium,Secondary,1.4,0,Stable,6,Luxor,Public,0
+STU_00135,100.0,1.18,11,2,Medium,Primary,2.9,1,Stable,2,Aswan,Public,0
+STU_00136,73.3,3.16,15,0,High,Secondary,3.8,1,Orphan,8,Aswan,Public,0
+STU_00137,80.2,2.56,9,2,High,Primary,0.4,1,Stable,11,Giza,Private,0
+STU_00138,97.2,1.47,13,1,Medium,University,0.1,1,Divorced,6,Other,Public,0
+STU_00139,66.5,1.46,5,0,Low,Secondary,15.5,1,Single Parent,6,Luxor,Public,1
+STU_00140,88.4,2.23,11,1,Low,Secondary,0.8,1,Stable,8,Luxor,Public,0
+STU_00141,100.0,3.84,6,1,Low,University,0.2,1,Stable,1,Alexandria,Private,0
+STU_00142,60.9,2.29,15,0,Medium,Primary,0.6,1,Stable,2,Cairo,Public,0
+STU_00143,87.8,1.3,11,1,Medium,None,0.1,1,Single Parent,12,Other,Private,0
+STU_00144,88.9,2.3,6,0,Medium,Secondary,1.5,1,Single Parent,12,Giza,Private,0
+STU_00145,96.7,2.28,9,0,High,University,4.9,1,Stable,9,Other,Public,0
+STU_00146,66.4,0.34,9,0,High,Primary,1.3,1,Stable,11,Luxor,Public,0
+STU_00147,65.2,2.46,18,0,High,None,1.8,1,Divorced,12,Alexandria,Private,0
+STU_00148,92.8,2.32,8,2,Low,Primary,3.4,1,Stable,8,Cairo,Public,1
+STU_00149,89.5,3.06,9,3,Medium,Secondary,2.1,0,Divorced,12,Giza,Azhari,1
+STU_00150,88.8,3.98,11,0,Low,Primary,5.9,1,Single Parent,7,Other,Public,0
+STU_00151,90.2,3.4,11,0,Low,Secondary,6.0,1,Stable,7,Giza,Public,0
+STU_00152,74.8,2.28,6,2,Low,University,0.0,0,Stable,5,Luxor,Azhari,0
+STU_00153,88.5,1.61,13,1,Low,Secondary,4.5,1,Stable,2,Giza,Public,0
+STU_00154,89.4,4.0,6,3,Medium,Primary,1.9,1,Stable,11,Alexandria,Public,0
+STU_00155,74.3,2.55,8,2,High,Secondary,13.5,1,Stable,6,Giza,Private,0
+STU_00156,100.0,2.51,12,2,Low,None,2.0,0,Divorced,10,Aswan,Public,1
+STU_00157,92.1,2.48,13,3,Medium,University,13.0,1,Single Parent,3,Alexandria,Public,1
+STU_00158,67.1,2.66,8,0,Medium,Secondary,4.2,1,Single Parent,4,Other,Public,1
+STU_00159,94.8,2.38,10,1,Low,Primary,0.9,0,Stable,10,Cairo,Private,0
+STU_00160,70.4,2.04,9,2,Medium,Secondary,2.3,1,Orphan,12,Cairo,Private,0
+STU_00161,96.8,2.06,9,1,Low,Secondary,14.5,1,Divorced,11,Luxor,Public,1
+STU_00162,100.0,2.47,13,1,Medium,Secondary,5.8,0,Stable,2,Luxor,Private,0
+STU_00163,72.7,2.07,13,3,Medium,None,0.3,1,Stable,2,Aswan,Private,1
+STU_00164,99.5,1.93,9,4,Low,University,3.7,1,Stable,12,Other,Public,0
+STU_00165,91.2,2.59,13,1,Low,University,1.3,1,Single Parent,8,Cairo,Public,0
+STU_00166,97.3,2.3,10,0,Medium,Secondary,0.0,0,Stable,8,Cairo,Public,0
+STU_00167,100.0,3.7,18,0,High,University,1.5,0,Divorced,10,Cairo,Public,1
+STU_00168,81.3,0.38,5,4,Low,Primary,0.8,0,Stable,6,Cairo,Private,0
+STU_00169,73.7,3.37,9,2,Medium,Secondary,5.1,1,Divorced,5,Giza,Private,0
+STU_00170,71.7,3.5,5,0,Medium,Secondary,1.2,1,Stable,8,Other,Public,0
+STU_00171,72.8,0.84,6,2,High,Secondary,5.3,0,Stable,4,Alexandria,Public,1
+STU_00172,83.8,2.23,12,0,High,Secondary,0.0,0,Stable,11,Alexandria,Public,0
+STU_00173,90.1,2.2,9,1,Medium,Primary,1.1,1,Stable,4,Aswan,Public,0
+STU_00174,89.2,1.37,10,2,Medium,None,0.8,1,Divorced,5,Giza,Public,0
+STU_00175,97.4,1.88,13,0,High,Primary,0.8,1,Stable,1,Cairo,Public,0
+STU_00176,85.2,1.61,12,2,Low,Primary,0.2,1,Stable,1,Cairo,Public,0
+STU_00177,100.0,3.9,10,1,Low,Secondary,0.6,1,Stable,2,Luxor,Public,1
+STU_00178,81.0,3.25,11,1,Low,Primary,2.4,0,Stable,8,Luxor,Private,1
+STU_00179,100.0,3.52,4,1,High,None,1.0,1,Stable,7,Aswan,Public,0
+STU_00180,94.4,3.08,6,2,High,Secondary,1.6,1,Stable,10,Cairo,Public,0
+STU_00181,72.1,1.6,10,0,Low,Secondary,1.4,1,Single Parent,9,Aswan,Public,0
+STU_00182,68.9,2.08,2,1,Medium,University,6.3,1,Stable,5,Giza,Public,0
+STU_00183,92.2,2.89,12,0,Medium,Secondary,7.1,0,Divorced,2,Alexandria,Public,0
+STU_00184,81.6,1.52,4,0,Low,Primary,2.0,0,Single Parent,7,Cairo,Public,0
+STU_00185,95.7,3.07,17,3,High,University,1.2,1,Stable,8,Other,Private,0
+STU_00186,92.1,2.31,8,1,Low,Secondary,0.3,0,Stable,12,Giza,Public,0
+STU_00187,83.9,2.2,8,2,Low,None,9.2,0,Stable,7,Cairo,Private,1
+STU_00188,72.3,3.07,12,1,Medium,Secondary,0.2,0,Single Parent,7,Other,Azhari,0
+STU_00189,62.3,2.86,6,1,Medium,University,1.1,0,Single Parent,12,Luxor,Private,1
+STU_00190,78.3,2.21,8,0,Low,Primary,1.1,1,Stable,5,Aswan,Public,0
+STU_00191,97.8,3.43,8,0,Medium,Primary,1.2,0,Divorced,2,Luxor,Azhari,0
+STU_00192,88.2,1.64,11,1,Medium,None,0.5,1,Stable,6,Alexandria,Public,0
+STU_00193,66.3,2.99,7,1,Low,Primary,4.6,1,Single Parent,4,Luxor,Public,0
+STU_00194,87.6,2.97,11,0,Low,Secondary,0.4,1,Single Parent,10,Cairo,Private,1
+STU_00195,90.8,2.25,11,1,Medium,Secondary,3.0,0,Stable,2,Other,Public,0
+STU_00196,71.7,2.76,13,1,Low,None,0.4,1,Stable,12,Luxor,Public,0
+STU_00197,87.3,1.5,11,0,High,University,0.2,0,Stable,9,Cairo,Public,0
+STU_00198,85.9,3.24,13,0,High,University,7.2,1,Stable,7,Alexandria,Public,0
+STU_00199,67.9,2.35,6,1,High,Secondary,0.6,1,Divorced,6,Other,Public,0
+STU_00200,90.4,2.08,16,2,Low,University,5.2,1,Stable,12,Luxor,Public,0
+STU_00201,93.4,3.34,9,0,High,None,2.4,1,Stable,5,Aswan,Azhari,0
+STU_00202,100.0,1.94,9,1,Medium,Secondary,0.2,1,Stable,3,Aswan,Azhari,0
+STU_00203,100.0,1.37,16,0,Low,Secondary,9.3,1,Single Parent,12,Other,Private,0
+STU_00204,64.3,1.25,6,0,Low,University,0.9,1,Stable,10,Aswan,Public,1
+STU_00205,70.9,2.98,14,0,Low,University,5.9,1,Stable,10,Luxor,Public,0
+STU_00206,92.7,1.48,8,2,Medium,Primary,0.6,1,Stable,4,Luxor,Azhari,0
+STU_00207,92.7,3.9,15,1,Medium,University,5.8,1,Single Parent,3,Other,Private,0
+STU_00208,92.7,0.83,13,1,Low,None,0.0,1,Divorced,12,Luxor,Public,0
+STU_00209,100.0,3.86,13,1,Medium,University,2.2,1,Stable,11,Cairo,Public,0
+STU_00210,93.6,2.67,6,1,Low,University,4.4,1,Stable,8,Alexandria,Public,0
+STU_00211,100.0,2.42,6,0,Medium,Primary,8.2,1,Stable,3,Aswan,Public,0
+STU_00212,99.3,2.06,13,1,Low,Secondary,7.2,0,Stable,7,Cairo,Public,1
+STU_00213,94.8,2.82,10,0,High,None,5.1,1,Stable,7,Other,Private,0
+STU_00214,80.3,2.47,12,1,High,Secondary,6.6,0,Single Parent,7,Aswan,Public,0
+STU_00215,96.4,3.38,11,0,Medium,Secondary,0.7,1,Stable,7,Cairo,Public,0
+STU_00216,73.4,2.59,8,3,Low,Secondary,1.0,0,Divorced,2,Luxor,Public,1
+STU_00217,81.4,2.62,11,0,Low,University,1.0,0,Stable,10,Other,Public,0
+STU_00218,77.7,2.21,6,1,High,Secondary,1.4,1,Divorced,3,Other,Public,1
+STU_00219,86.2,2.45,5,0,Low,Secondary,1.5,1,Divorced,10,Aswan,Public,1
+STU_00220,100.0,2.75,13,2,Low,University,2.4,0,Stable,9,Luxor,Public,1
+STU_00221,57.0,1.13,10,0,Low,University,0.5,1,Stable,3,Aswan,Private,0
+STU_00222,95.3,1.42,11,0,Medium,None,3.5,0,Stable,2,Giza,Public,1
+STU_00223,60.8,3.09,9,1,Medium,University,0.6,0,Stable,9,Cairo,Public,0
+STU_00224,77.9,2.64,10,2,High,None,1.1,1,Stable,10,Giza,Public,0
+STU_00225,100.0,2.35,13,0,Low,University,2.1,1,Stable,9,Cairo,Private,0
+STU_00226,86.0,2.51,12,0,Low,Primary,4.8,0,Single Parent,4,Alexandria,Public,0
+STU_00227,68.8,2.78,18,3,High,None,4.0,1,Stable,12,Other,Private,0
+STU_00228,74.3,2.07,8,0,High,Secondary,3.1,0,Divorced,9,Aswan,Public,0
+STU_00229,95.2,1.88,8,3,Low,Secondary,0.5,1,Stable,3,Alexandria,Private,0
+STU_00230,74.0,2.66,9,2,Medium,Primary,2.4,1,Divorced,7,Alexandria,Private,0
+STU_00231,88.2,1.72,14,1,Low,None,0.3,1,Stable,7,Other,Public,0
+STU_00232,85.7,2.83,9,1,High,Secondary,1.4,1,Orphan,11,Other,Public,0
+STU_00233,75.2,1.14,12,2,Low,University,1.6,1,Stable,8,Cairo,Public,1
+STU_00234,100.0,3.32,11,1,High,Primary,0.1,1,Stable,10,Giza,Private,0
+STU_00235,94.5,2.88,13,2,Medium,Primary,1.0,0,Stable,4,Luxor,Public,0
+STU_00236,54.6,2.7,11,0,Medium,Secondary,9.3,1,Stable,3,Cairo,Public,0
+STU_00237,87.8,3.29,11,1,Low,None,9.2,1,Stable,3,Luxor,Private,0
+STU_00238,75.1,3.83,11,2,Medium,University,1.3,0,Stable,12,Alexandria,Private,0
+STU_00239,97.8,3.31,11,0,Medium,University,0.1,0,Stable,5,Luxor,Public,0
+STU_00240,73.1,1.03,8,1,Low,Secondary,0.6,1,Orphan,11,Giza,Public,0
+STU_00241,83.3,1.48,10,0,Medium,Primary,1.5,1,Stable,1,Cairo,Public,0
+STU_00242,92.6,2.0,4,1,High,University,8.9,0,Stable,10,Other,Public,0
+STU_00243,98.0,2.52,13,1,Medium,Secondary,0.5,0,Divorced,3,Giza,Public,0
+STU_00244,67.0,2.91,9,1,Medium,University,4.3,1,Stable,6,Giza,Public,1
+STU_00245,80.0,1.92,8,0,Low,Secondary,0.3,1,Stable,3,Cairo,Public,0
+STU_00246,77.9,2.65,5,2,Medium,University,11.9,1,Stable,5,Other,Private,0
+STU_00247,75.2,1.9,11,0,Low,Secondary,1.4,1,Single Parent,9,Giza,Public,0
+STU_00248,100.0,2.01,11,0,Medium,Secondary,4.5,0,Orphan,2,Other,Public,0
+STU_00249,91.1,1.37,11,0,High,University,1.3,1,Orphan,11,Aswan,Public,1
+STU_00250,66.1,1.76,5,0,Medium,Secondary,3.0,1,Stable,2,Aswan,Public,1
+STU_00251,98.8,1.42,14,0,Low,Secondary,0.6,1,Divorced,12,Aswan,Public,0
+STU_00252,100.0,1.72,11,1,Low,Primary,0.5,0,Stable,6,Luxor,Public,0
+STU_00253,100.0,3.34,7,2,Medium,Secondary,8.3,1,Stable,6,Giza,Private,0
+STU_00254,62.2,1.74,8,5,Medium,Secondary,7.5,1,Stable,11,Cairo,Public,0
+STU_00255,77.7,4.0,8,0,High,Primary,6.6,1,Stable,11,Cairo,Public,0
+STU_00256,100.0,2.89,7,2,High,None,2.9,1,Stable,8,Luxor,Azhari,0
+STU_00257,74.4,2.65,7,1,Medium,Secondary,5.0,0,Stable,12,Cairo,Public,0
+STU_00258,91.7,1.81,10,1,Low,University,0.2,1,Stable,11,Aswan,Private,0
+STU_00259,96.6,3.06,6,1,Low,Secondary,1.2,1,Stable,2,Giza,Public,0
+STU_00260,71.1,2.04,12,0,Low,Primary,1.1,1,Divorced,9,Cairo,Private,0
+STU_00261,84.1,2.6,9,1,Low,Secondary,3.0,1,Stable,2,Cairo,Public,0
+STU_00262,36.4,4.0,13,2,Medium,None,1.3,1,Divorced,1,Alexandria,Private,0
+STU_00263,69.6,2.42,11,1,Medium,Secondary,0.5,1,Stable,10,Alexandria,Private,0
+STU_00264,81.2,3.42,17,1,Medium,Primary,2.7,1,Divorced,2,Alexandria,Public,0
+STU_00265,66.3,1.94,3,1,Low,Primary,5.1,0,Stable,12,Giza,Public,0
+STU_00266,100.0,2.47,8,1,Low,Primary,1.4,1,Stable,7,Aswan,Private,0
+STU_00267,63.5,3.92,15,1,Low,Primary,0.4,1,Stable,8,Other,Public,0
+STU_00268,78.4,2.0,8,1,Low,None,0.7,1,Stable,5,Aswan,Public,0
+STU_00269,87.0,3.95,9,0,High,Primary,0.8,1,Divorced,6,Aswan,Public,0
+STU_00270,100.0,3.07,4,1,Low,Secondary,1.1,1,Stable,12,Giza,Private,0
+STU_00271,63.5,2.05,15,2,Medium,Secondary,3.1,1,Stable,1,Giza,Public,0
+STU_00272,100.0,3.01,10,1,Low,Primary,2.8,1,Orphan,6,Alexandria,Public,1
+STU_00273,85.2,3.28,18,1,High,University,3.6,1,Stable,12,Cairo,Public,0
+STU_00274,70.3,3.0,16,0,Medium,None,1.4,1,Stable,8,Luxor,Private,0
+STU_00275,91.9,1.24,9,0,Low,Secondary,5.2,0,Stable,3,Luxor,Azhari,1
+STU_00276,88.0,1.92,7,0,Medium,None,0.7,0,Stable,11,Other,Azhari,0
+STU_00277,76.0,2.3,7,0,Medium,None,1.9,1,Stable,1,Cairo,Public,0
+STU_00278,86.0,2.44,11,3,High,Secondary,4.8,0,Stable,11,Other,Private,0
+STU_00279,79.2,3.0,5,0,Low,Secondary,0.6,0,Single Parent,4,Alexandria,Public,1
+STU_00280,86.7,2.64,7,0,High,University,0.3,1,Stable,1,Other,Public,0
+STU_00281,94.9,1.43,14,0,High,Secondary,6.5,1,Stable,8,Cairo,Public,0
+STU_00282,100.0,2.8,10,0,High,University,1.3,1,Stable,5,Cairo,Public,0
+STU_00283,66.4,2.99,10,1,Medium,None,3.5,1,Single Parent,1,Luxor,Azhari,0
+STU_00284,100.0,2.95,10,0,Medium,None,0.1,1,Divorced,8,Alexandria,Public,0
+STU_00285,55.7,3.36,10,0,Medium,None,3.5,1,Stable,9,Giza,Public,0
+STU_00286,82.7,3.17,11,2,Medium,Primary,1.1,0,Divorced,10,Other,Private,0
+STU_00287,93.8,2.87,4,2,Medium,Secondary,0.2,1,Stable,2,Luxor,Private,0
+STU_00288,89.2,2.44,13,0,Medium,Secondary,2.8,1,Stable,9,Other,Public,0
+STU_00289,75.7,1.17,7,3,Medium,None,0.8,1,Stable,8,Other,Public,1
+STU_00290,81.9,2.84,6,1,Medium,University,1.5,1,Stable,7,Giza,Private,0
+STU_00291,77.6,2.67,13,1,High,University,0.3,1,Stable,3,Alexandria,Public,0
+STU_00292,76.2,2.72,7,4,Low,Primary,0.5,0,Single Parent,2,Cairo,Public,0
+STU_00293,97.7,1.48,10,1,High,None,1.1,1,Stable,7,Aswan,Public,0
+STU_00294,90.4,1.64,10,0,Medium,Primary,0.3,1,Single Parent,5,Other,Public,0
+STU_00295,74.6,3.34,5,1,High,None,7.3,1,Stable,6,Aswan,Private,0
+STU_00296,98.5,2.47,13,1,Medium,None,0.0,0,Stable,4,Alexandria,Public,0
+STU_00297,89.6,3.05,7,0,Low,Secondary,2.0,1,Stable,2,Aswan,Public,0
+STU_00298,97.2,2.52,8,0,High,Primary,0.4,1,Stable,9,Other,Public,0
+STU_00299,94.4,2.52,11,0,Low,Primary,1.1,0,Stable,3,Giza,Public,0
+STU_00300,72.6,3.25,13,2,High,University,7.8,1,Stable,12,Aswan,Public,0
+STU_00301,76.6,2.09,15,0,Medium,Secondary,0.5,1,Stable,7,Alexandria,Public,0
+STU_00302,96.2,2.58,6,0,Medium,University,10.1,1,Stable,8,Alexandria,Public,0
+STU_00303,94.2,2.13,13,0,Low,None,0.7,1,Divorced,2,Giza,Public,0
+STU_00304,84.7,2.15,6,0,Medium,Primary,4.1,1,Stable,6,Aswan,Public,0
+STU_00305,86.8,2.25,7,1,Low,Secondary,2.4,1,Stable,11,Aswan,Public,0
+STU_00306,100.0,2.68,11,0,Low,None,6.5,1,Stable,8,Cairo,Public,0
+STU_00307,76.1,2.12,9,0,Low,None,2.4,0,Single Parent,7,Luxor,Public,1
+STU_00308,93.2,3.5,5,0,Low,Secondary,2.3,1,Divorced,11,Alexandria,Azhari,0
+STU_00309,82.0,1.78,13,1,High,Secondary,0.7,0,Stable,3,Cairo,Public,1
+STU_00310,81.7,2.35,19,0,High,Secondary,0.5,0,Stable,1,Alexandria,Public,0
+STU_00311,100.0,2.15,11,0,Low,Secondary,7.4,1,Stable,6,Cairo,Public,0
+STU_00312,97.4,3.66,14,1,Medium,Secondary,1.2,1,Single Parent,8,Luxor,Azhari,0
+STU_00313,97.2,2.66,6,0,Low,None,1.4,1,Stable,6,Cairo,Public,0
+STU_00314,100.0,3.33,11,2,Medium,Primary,4.3,1,Stable,5,Alexandria,Private,0
+STU_00315,85.3,1.31,7,1,High,Primary,1.2,1,Stable,11,Aswan,Public,0
+STU_00316,95.2,2.71,13,2,High,None,9.1,0,Stable,12,Alexandria,Azhari,0
+STU_00317,80.3,3.21,12,0,Medium,University,4.0,1,Single Parent,8,Other,Private,0
+STU_00318,89.9,2.57,10,1,Medium,Secondary,2.7,1,Stable,2,Giza,Public,0
+STU_00319,83.0,3.35,10,2,Low,Secondary,6.4,1,Stable,12,Giza,Public,0
+STU_00320,86.5,2.09,10,0,High,Primary,0.2,1,Stable,1,Other,Public,0
+STU_00321,93.9,3.63,8,1,Low,Primary,0.9,1,Divorced,1,Giza,Public,0
+STU_00322,72.7,4.0,5,0,Medium,Primary,1.9,1,Divorced,4,Giza,Public,0
+STU_00323,100.0,2.21,6,0,Medium,None,0.8,0,Stable,6,Luxor,Public,0
+STU_00324,69.9,2.14,9,1,Medium,Primary,4.1,1,Stable,9,Aswan,Public,0
+STU_00325,66.8,3.66,11,1,Low,University,7.5,1,Orphan,1,Aswan,Public,1
+STU_00326,100.0,3.76,8,0,High,Secondary,1.7,1,Stable,12,Alexandria,Public,0
+STU_00327,96.9,2.08,11,1,Low,Secondary,1.3,0,Stable,1,Other,Public,0
+STU_00328,94.4,2.16,12,0,Medium,Secondary,9.8,1,Stable,5,Cairo,Public,0
+STU_00329,94.4,2.27,12,1,Low,University,1.8,0,Single Parent,10,Alexandria,Azhari,0
+STU_00330,84.8,1.42,8,1,Low,None,2.0,1,Stable,5,Alexandria,Public,0
+STU_00331,71.5,1.77,12,2,Medium,Primary,1.3,1,Divorced,5,Alexandria,Private,1
+STU_00332,86.1,1.7,8,0,Medium,Primary,7.2,0,Stable,10,Alexandria,Public,0
+STU_00333,74.8,1.89,13,2,Low,University,2.5,1,Stable,6,Aswan,Public,0
+STU_00334,99.6,2.47,12,2,Low,University,4.3,0,Stable,8,Cairo,Public,0
+STU_00335,82.8,2.69,5,0,Medium,Primary,5.0,1,Stable,3,Alexandria,Public,0
+STU_00336,72.6,3.74,10,1,Medium,University,1.3,1,Stable,9,Aswan,Private,0
+STU_00337,80.2,1.7,10,0,High,University,1.7,0,Stable,1,Alexandria,Public,0
+STU_00338,91.2,3.29,21,2,Low,Primary,5.7,0,Stable,4,Giza,Public,0
+STU_00339,76.5,2.33,9,0,Low,Primary,1.4,1,Orphan,9,Alexandria,Azhari,0
+STU_00340,72.7,2.46,8,1,Low,Secondary,4.7,0,Single Parent,8,Other,Public,1
+STU_00341,88.7,3.04,8,1,Low,University,8.5,0,Stable,10,Other,Azhari,0
+STU_00342,88.7,1.6,12,0,Medium,Primary,2.9,1,Stable,9,Alexandria,Azhari,0
+STU_00343,77.4,2.81,14,1,Medium,University,4.1,1,Stable,1,Luxor,Public,0
+STU_00344,77.9,2.63,14,2,Low,Primary,4.9,1,Stable,9,Giza,Public,0
+STU_00345,88.5,2.89,12,1,Low,Secondary,5.6,0,Divorced,3,Cairo,Public,0
+STU_00346,63.3,2.73,5,1,Low,Secondary,1.5,0,Stable,11,Alexandria,Public,0
+STU_00347,63.9,4.0,8,2,High,Secondary,0.2,0,Stable,12,Cairo,Public,0
+STU_00348,74.2,1.99,8,0,High,University,1.5,0,Divorced,10,Giza,Azhari,0
+STU_00349,81.8,2.08,12,0,Low,University,3.4,1,Stable,9,Alexandria,Private,0
+STU_00350,89.7,2.0,12,0,Low,University,1.8,1,Stable,1,Luxor,Public,0
+STU_00351,100.0,2.06,15,1,High,None,4.1,0,Stable,1,Aswan,Public,0
+STU_00352,97.9,1.99,4,1,High,Secondary,1.3,1,Stable,9,Luxor,Public,0
+STU_00353,82.6,3.45,13,2,Medium,None,3.0,1,Stable,11,Luxor,Public,0
+STU_00354,84.7,3.64,14,0,Low,Secondary,0.6,1,Divorced,6,Aswan,Private,1
+STU_00355,70.0,2.04,11,0,Low,Secondary,4.2,1,Divorced,4,Aswan,Public,0
+STU_00356,84.7,1.83,14,1,Medium,Secondary,2.4,1,Stable,7,Other,Public,0
+STU_00357,80.7,2.88,10,0,Low,Secondary,0.7,0,Single Parent,5,Aswan,Public,0
+STU_00358,89.8,2.06,8,2,Low,University,1.0,0,Stable,10,Alexandria,Private,0
+STU_00359,72.6,3.01,13,0,Medium,None,4.1,1,Divorced,7,Cairo,Public,0
+STU_00360,92.8,2.66,15,2,Low,Secondary,2.0,0,Stable,8,Other,Private,0
+STU_00361,100.0,1.29,11,2,Medium,Primary,0.7,1,Orphan,8,Other,Public,1
+STU_00362,83.4,3.74,11,0,Low,None,10.3,1,Single Parent,1,Cairo,Private,0
+STU_00363,91.0,3.94,7,2,Low,Primary,3.8,1,Stable,8,Other,Public,0
+STU_00364,95.4,2.01,5,0,Medium,University,9.4,1,Single Parent,6,Aswan,Public,0
+STU_00365,79.0,2.19,10,0,Low,University,1.7,1,Divorced,4,Luxor,Private,0
+STU_00366,88.4,2.73,17,4,High,University,1.9,1,Divorced,12,Giza,Public,1
+STU_00367,85.2,2.77,12,2,Medium,University,6.8,1,Stable,8,Aswan,Public,0
+STU_00368,86.5,3.03,11,1,Low,Primary,2.2,0,Divorced,3,Luxor,Public,1
+STU_00369,73.4,4.0,7,1,Medium,Primary,3.7,1,Orphan,4,Luxor,Private,0
+STU_00370,85.4,2.36,10,0,Low,Secondary,0.9,0,Stable,6,Other,Azhari,1
+STU_00371,92.5,1.86,6,0,High,Secondary,1.8,1,Single Parent,11,Alexandria,Public,0
+STU_00372,100.0,1.4,10,0,Low,Secondary,0.4,1,Stable,7,Alexandria,Public,0
+STU_00373,99.4,1.92,11,0,Medium,Primary,0.7,1,Stable,4,Other,Private,0
+STU_00374,100.0,2.47,7,0,Low,Secondary,0.0,1,Stable,4,Other,Public,0
+STU_00375,73.5,3.94,7,2,Medium,Secondary,0.1,1,Stable,7,Cairo,Azhari,0
+STU_00376,98.1,2.09,5,0,High,Primary,11.4,1,Stable,6,Cairo,Public,0
+STU_00377,87.8,2.68,13,0,High,Secondary,0.8,0,Stable,11,Giza,Azhari,0
+STU_00378,100.0,2.49,10,1,Low,Secondary,3.3,1,Single Parent,8,Giza,Private,0
+STU_00379,72.9,3.45,16,3,Low,Secondary,5.5,1,Stable,1,Giza,Private,0
+STU_00380,72.4,4.0,5,1,High,Primary,2.4,1,Stable,10,Giza,Public,0
+STU_00381,76.0,2.08,5,2,High,Secondary,0.5,1,Stable,11,Luxor,Public,0
+STU_00382,53.1,2.11,10,0,Low,None,3.9,0,Stable,7,Luxor,Public,1
+STU_00383,77.1,3.34,10,0,Medium,Primary,2.8,1,Single Parent,12,Cairo,Public,0
+STU_00384,73.6,3.05,8,1,Low,University,3.9,1,Stable,7,Alexandria,Public,0
+STU_00385,87.3,3.98,9,1,High,Secondary,4.4,1,Divorced,11,Other,Public,0
+STU_00386,90.1,2.97,15,3,Low,Primary,11.1,0,Stable,7,Alexandria,Private,1
+STU_00387,100.0,2.21,11,0,Low,Secondary,2.6,1,Stable,7,Aswan,Public,0
+STU_00388,99.3,2.97,13,0,Medium,Secondary,1.3,1,Stable,10,Luxor,Public,0
+STU_00389,76.3,3.39,11,1,Low,University,3.1,0,Stable,10,Giza,Public,0
+STU_00390,71.5,3.16,7,1,Medium,Secondary,0.2,1,Stable,8,Giza,Public,0
+STU_00391,92.4,2.91,11,0,Medium,Secondary,6.8,1,Stable,9,Aswan,Public,0
+STU_00392,65.2,3.35,5,0,Low,Secondary,0.4,1,Stable,9,Alexandria,Public,0
+STU_00393,100.0,3.44,10,1,Low,None,1.2,1,Divorced,2,Giza,Private,0
+STU_00394,100.0,3.61,6,1,Medium,Primary,5.1,1,Stable,7,Alexandria,Public,0
+STU_00395,78.0,3.02,13,1,Low,Secondary,2.7,1,Stable,7,Other,Public,0
+STU_00396,59.3,2.37,4,2,Medium,Secondary,1.5,1,Stable,4,Aswan,Public,1
+STU_00397,100.0,2.62,16,4,High,Secondary,1.9,0,Stable,9,Alexandria,Private,0
+STU_00398,83.3,3.47,12,1,Medium,Primary,5.8,0,Orphan,8,Other,Public,0
+STU_00399,100.0,1.85,11,0,Low,None,1.2,1,Stable,12,Alexandria,Private,0
+STU_00400,61.1,2.79,12,1,Low,Secondary,6.1,1,Stable,1,Alexandria,Public,0
+STU_00401,76.0,2.19,15,4,Low,Primary,0.3,0,Single Parent,2,Giza,Private,0
+STU_00402,85.1,2.52,10,0,Low,Secondary,4.5,1,Stable,2,Cairo,Public,0
+STU_00403,85.7,3.52,8,1,Medium,None,5.6,1,Stable,12,Luxor,Public,0
+STU_00404,78.2,2.65,11,0,Medium,Secondary,0.6,0,Stable,12,Alexandria,Public,0
+STU_00405,94.3,2.54,6,0,Low,University,1.7,1,Stable,11,Alexandria,Public,1
+STU_00406,69.0,1.41,8,2,Low,Primary,0.5,0,Divorced,8,Alexandria,Public,1
+STU_00407,82.9,3.1,11,1,Low,Secondary,3.7,1,Divorced,1,Cairo,Private,0
+STU_00408,86.8,3.02,12,0,Medium,None,2.3,1,Single Parent,4,Other,Public,0
+STU_00409,92.7,4.0,12,2,Low,Secondary,3.0,1,Stable,10,Aswan,Azhari,0
+STU_00410,95.7,2.25,8,0,Medium,Secondary,0.7,0,Stable,12,Giza,Private,0
+STU_00411,68.1,2.68,9,2,Low,Secondary,0.7,1,Divorced,5,Cairo,Public,1
+STU_00412,62.0,2.7,15,2,High,Secondary,0.1,1,Stable,9,Other,Private,0
+STU_00413,100.0,3.76,8,3,High,University,1.2,1,Stable,7,Alexandria,Public,0
+STU_00414,90.0,2.42,9,1,Low,Primary,2.5,0,Stable,8,Other,Public,0
+STU_00415,73.8,2.72,12,0,Low,None,5.9,1,Stable,11,Cairo,Azhari,0
+STU_00416,100.0,2.99,9,3,Medium,University,3.3,1,Stable,9,Cairo,Public,0
+STU_00417,86.7,2.65,9,1,Low,Secondary,1.7,1,Orphan,7,Cairo,Public,0
+STU_00418,100.0,2.14,15,4,Medium,University,9.2,1,Orphan,5,Aswan,Public,0
+STU_00419,86.0,2.66,6,1,High,Secondary,3.8,1,Stable,5,Luxor,Public,0
+STU_00420,100.0,3.36,11,1,Medium,University,8.0,1,Stable,10,Giza,Azhari,0
+STU_00421,100.0,1.68,8,1,High,Secondary,2.2,0,Stable,11,Aswan,Public,0
+STU_00422,81.3,2.61,9,1,Low,Secondary,0.9,1,Orphan,6,Aswan,Public,0
+STU_00423,99.6,1.94,12,1,Low,University,0.2,0,Stable,5,Luxor,Public,0
+STU_00424,94.7,3.46,9,2,Medium,Secondary,3.9,1,Divorced,12,Aswan,Public,0
+STU_00425,100.0,1.28,12,0,Low,Primary,0.4,0,Stable,11,Cairo,Public,1
+STU_00426,70.5,2.05,10,2,Medium,Primary,1.1,1,Stable,9,Cairo,Public,0
+STU_00427,95.3,2.8,9,1,Low,Primary,2.3,0,Stable,3,Other,Public,0
+STU_00428,100.0,3.75,6,2,Low,Primary,2.5,1,Divorced,3,Alexandria,Public,0
+STU_00429,58.6,2.45,13,0,High,Primary,2.8,1,Stable,7,Aswan,Azhari,0
+STU_00430,67.3,2.06,8,2,Low,Secondary,0.5,0,Stable,7,Alexandria,Public,0
+STU_00431,54.4,4.0,8,3,High,Secondary,1.4,0,Stable,6,Giza,Private,1
+STU_00432,81.0,1.34,11,1,High,Secondary,2.9,0,Divorced,3,Cairo,Private,0
+STU_00433,95.8,0.74,18,0,Medium,Secondary,10.5,1,Orphan,7,Other,Private,0
+STU_00434,100.0,2.85,9,1,Medium,None,3.9,1,Stable,5,Giza,Private,0
+STU_00435,86.1,2.1,10,2,Medium,None,7.7,1,Orphan,7,Other,Public,0
+STU_00436,100.0,1.68,10,0,High,Primary,4.3,0,Stable,2,Luxor,Public,0
+STU_00437,64.3,3.07,9,0,Low,Secondary,2.7,1,Stable,6,Cairo,Public,0
+STU_00438,59.4,2.7,7,0,Medium,Primary,0.6,1,Stable,8,Giza,Public,0
+STU_00439,84.2,2.05,10,1,Medium,Primary,3.3,1,Stable,1,Luxor,Private,0
+STU_00440,90.8,1.48,11,3,Medium,Secondary,2.9,1,Divorced,4,Giza,Public,1
+STU_00441,84.5,3.2,9,0,Medium,University,2.8,0,Divorced,11,Other,Private,1
+STU_00442,54.0,3.02,10,2,Low,None,2.0,0,Stable,1,Luxor,Public,0
+STU_00443,83.7,2.42,11,1,Medium,Secondary,2.3,0,Stable,1,Luxor,Azhari,0
+STU_00444,65.4,3.98,11,2,High,Secondary,1.2,0,Divorced,10,Cairo,Public,0
+STU_00445,95.0,1.64,9,3,Low,University,2.2,0,Single Parent,12,Alexandria,Public,1
+STU_00446,90.5,1.28,10,1,High,University,0.7,0,Stable,11,Other,Public,1
+STU_00447,70.9,1.95,15,0,Medium,None,4.9,1,Single Parent,8,Other,Private,0
+STU_00448,77.3,2.46,10,0,High,Primary,0.6,1,Stable,7,Luxor,Public,0
+STU_00449,69.1,2.69,6,4,Medium,University,0.3,1,Stable,12,Luxor,Azhari,1
+STU_00450,84.1,2.31,6,1,Medium,Secondary,1.7,1,Divorced,10,Cairo,Azhari,0
+STU_00451,99.3,2.78,8,0,Low,Secondary,3.2,1,Stable,1,Alexandria,Private,0
+STU_00452,70.2,1.5,16,0,High,Secondary,1.7,0,Stable,11,Other,Public,0
+STU_00453,92.6,3.66,10,1,Low,Secondary,1.0,1,Stable,2,Aswan,Private,0
+STU_00454,77.0,2.43,11,0,High,University,2.5,0,Divorced,4,Aswan,Private,1
+STU_00455,73.1,3.39,8,0,High,University,1.3,1,Divorced,1,Alexandria,Public,0
+STU_00456,83.4,2.77,13,0,Low,Secondary,8.1,1,Stable,3,Giza,Public,0
+STU_00457,69.5,2.87,10,3,Low,Primary,7.7,1,Stable,8,Cairo,Public,1
+STU_00458,76.7,2.96,13,0,Medium,University,2.1,0,Stable,8,Alexandria,Public,0
+STU_00459,67.0,2.86,7,1,Low,None,1.2,0,Stable,8,Aswan,Public,1
+STU_00460,100.0,3.01,14,0,High,Primary,4.0,1,Stable,6,Luxor,Azhari,0
+STU_00461,85.5,3.56,9,0,Low,University,0.1,0,Divorced,6,Aswan,Public,1
+STU_00462,74.5,2.66,12,0,Low,Primary,1.9,1,Stable,5,Luxor,Public,1
+STU_00463,88.2,3.07,12,0,High,Primary,1.2,1,Stable,9,Cairo,Azhari,0
+STU_00464,83.3,2.43,8,0,Medium,None,7.6,1,Stable,4,Luxor,Public,0
+STU_00465,81.7,3.65,13,1,High,University,0.0,1,Stable,10,Alexandria,Private,0
+STU_00466,94.2,1.96,8,0,Low,Secondary,2.4,1,Single Parent,12,Luxor,Public,0
+STU_00467,96.4,3.94,12,1,Medium,Secondary,4.0,0,Stable,12,Giza,Public,0
+STU_00468,77.0,2.47,11,0,Medium,Primary,2.0,1,Stable,12,Alexandria,Public,0
+STU_00469,76.4,1.36,14,1,Medium,University,0.3,1,Stable,7,Cairo,Public,0
+STU_00470,80.9,2.6,5,0,Medium,University,10.8,1,Stable,1,Alexandria,Public,0
+STU_00471,50.5,1.96,4,1,Medium,Primary,2.2,0,Stable,9,Giza,Private,0
+STU_00472,62.3,3.17,9,2,Medium,Secondary,2.9,1,Stable,7,Cairo,Public,0
+STU_00473,100.0,1.98,8,1,Low,Primary,0.8,1,Stable,10,Aswan,Private,0
+STU_00474,100.0,2.14,10,0,Medium,University,2.0,1,Stable,12,Giza,Public,0
+STU_00475,81.3,0.99,4,1,Low,Secondary,1.7,1,Stable,9,Cairo,Public,0
+STU_00476,93.6,2.14,3,1,Medium,University,0.2,0,Stable,7,Luxor,Public,0
+STU_00477,89.7,0.56,9,1,Low,Primary,0.3,1,Single Parent,2,Alexandria,Public,0
+STU_00478,100.0,1.23,7,1,Medium,University,5.5,1,Stable,6,Cairo,Private,0
+STU_00479,100.0,3.11,9,1,Medium,University,0.8,1,Stable,10,Alexandria,Azhari,0
+STU_00480,83.1,3.13,8,2,Low,Secondary,0.7,1,Stable,12,Luxor,Private,0
+STU_00481,70.7,2.84,7,2,Low,University,2.1,0,Stable,11,Cairo,Public,1
+STU_00482,60.9,1.73,9,4,Low,Primary,4.4,1,Divorced,4,Aswan,Public,0
+STU_00483,88.1,2.46,6,0,Medium,None,0.2,1,Stable,3,Giza,Public,0
+STU_00484,73.7,2.5,10,1,High,Secondary,2.6,1,Divorced,2,Cairo,Private,0
+STU_00485,63.7,1.57,11,1,Low,Secondary,0.4,1,Stable,6,Luxor,Public,0
+STU_00486,75.3,3.7,7,1,Medium,Secondary,0.1,1,Stable,8,Cairo,Public,0
+STU_00487,68.8,3.2,10,1,Low,Primary,0.2,1,Divorced,6,Alexandria,Public,1
+STU_00488,100.0,2.32,6,0,Medium,Secondary,5.4,0,Stable,9,Other,Public,0
+STU_00489,98.2,2.52,8,1,High,Primary,0.4,1,Stable,5,Cairo,Public,0
+STU_00490,84.9,2.67,8,0,Low,Secondary,0.1,1,Stable,2,Aswan,Public,0
+STU_00491,100.0,0.87,11,0,Medium,Secondary,1.7,1,Divorced,8,Cairo,Private,0
+STU_00492,86.2,2.3,12,1,Low,Secondary,5.6,1,Stable,9,Giza,Azhari,0
+STU_00493,72.1,1.95,3,1,Low,Primary,0.9,1,Orphan,10,Cairo,Public,0
+STU_00494,100.0,1.7,12,1,Low,Secondary,1.6,1,Stable,4,Other,Public,0
+STU_00495,93.1,2.28,14,0,Low,Primary,0.1,1,Orphan,6,Alexandria,Public,0
+STU_00496,69.4,3.94,7,1,Medium,Primary,1.8,0,Stable,11,Cairo,Azhari,0
+STU_00497,82.1,3.01,8,1,Medium,University,2.6,1,Divorced,10,Aswan,Azhari,0
+STU_00498,71.9,2.04,9,1,Medium,University,2.5,0,Stable,8,Luxor,Azhari,0
+STU_00499,64.3,2.96,14,0,Low,Primary,1.2,1,Single Parent,9,Cairo,Private,1

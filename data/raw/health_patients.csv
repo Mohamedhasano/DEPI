@@ -1,0 +1,501 @@
+patient_id,visits_last_6months,days_since_last_visit,medication_adherence,prescriptions_filled,chronic_condition,condition_severity,age,distance_to_clinic,insurance_status,appointment_missed,governorate,discontinued
+PAT_000000,5,15,84.2,3,Asthma,Moderate,57,1.0,Insured,2,Giza,0
+PAT_000001,4,1,100.0,5,Hypertension,Mild,58,2.3,Insured,3,Giza,1
+PAT_000002,4,19,74.9,2,Diabetes,Moderate,59,2.8,Uninsured,2,Alexandria,0
+PAT_000003,4,23,88.4,2,Heart Disease,Mild,55,4.9,Insured,2,Alexandria,0
+PAT_000004,2,7,53.2,4,Hypertension,Severe,44,0.4,Government,1,Other,0
+PAT_000005,5,99,67.3,3,Asthma,Mild,54,3.5,Insured,4,Other,1
+PAT_000006,2,72,88.9,2,Hypertension,Moderate,48,1.0,Insured,5,Alexandria,0
+PAT_000007,5,38,92.0,1,Other,Mild,30,4.3,Uninsured,1,Luxor,0
+PAT_000008,3,22,69.1,5,Diabetes,Moderate,43,5.1,Government,1,Luxor,0
+PAT_000009,5,61,73.6,3,Heart Disease,Moderate,68,4.1,Government,4,Cairo,1
+PAT_000010,7,4,44.6,4,Other,Moderate,78,6.7,Government,2,Alexandria,0
+PAT_000011,1,46,67.9,1,Asthma,Moderate,64,2.0,Government,4,Aswan,0
+PAT_000012,4,3,92.8,3,Other,Severe,78,7.2,Insured,3,Other,0
+PAT_000013,3,47,86.5,4,Other,Mild,56,2.8,Insured,2,Alexandria,0
+PAT_000014,3,9,85.0,2,Asthma,Mild,81,3.3,Insured,2,Luxor,0
+PAT_000015,0,62,76.0,2,Other,Mild,85,5.2,Uninsured,0,Alexandria,0
+PAT_000016,5,86,75.1,2,Heart Disease,Severe,28,0.1,Government,2,Luxor,1
+PAT_000017,4,4,61.8,4,Hypertension,Mild,58,5.3,Uninsured,0,Alexandria,0
+PAT_000018,6,18,89.0,5,Other,Moderate,56,4.8,Government,4,Aswan,0
+PAT_000019,7,118,83.4,2,Heart Disease,Moderate,48,1.9,Uninsured,3,Cairo,0
+PAT_000020,1,19,84.8,2,Hypertension,Mild,62,0.4,Insured,3,Aswan,1
+PAT_000021,5,59,64.5,4,Hypertension,Mild,55,0.5,Insured,0,Luxor,0
+PAT_000022,2,26,31.9,0,Other,Mild,43,12.8,Government,4,Other,0
+PAT_000023,6,14,96.9,3,Heart Disease,Moderate,54,5.8,Government,2,Other,0
+PAT_000024,6,10,65.4,0,Other,Mild,73,0.7,Government,1,Giza,1
+PAT_000025,4,6,57.7,2,Asthma,Mild,57,2.2,Insured,1,Aswan,1
+PAT_000026,3,43,88.9,2,Hypertension,Severe,64,4.5,Government,3,Alexandria,0
+PAT_000027,5,14,67.2,1,Other,Severe,50,9.0,Insured,2,Cairo,0
+PAT_000028,5,21,96.2,4,Hypertension,Mild,61,0.2,Insured,1,Alexandria,0
+PAT_000029,2,20,87.3,5,Heart Disease,Mild,36,1.4,Government,2,Alexandria,0
+PAT_000030,1,25,88.7,1,Diabetes,Mild,47,11.0,Insured,1,Aswan,0
+PAT_000031,3,60,47.7,4,Other,Moderate,53,0.0,Government,2,Cairo,0
+PAT_000032,6,118,99.2,0,Other,Severe,35,1.1,Insured,3,Giza,1
+PAT_000033,4,15,80.2,6,Hypertension,Mild,42,16.0,Uninsured,2,Alexandria,1
+PAT_000034,2,52,67.6,5,Heart Disease,Mild,59,4.8,Government,1,Cairo,1
+PAT_000035,2,43,77.9,1,Asthma,Moderate,56,1.5,Insured,0,Giza,0
+PAT_000036,3,25,39.5,5,Heart Disease,Moderate,67,0.3,Government,0,Alexandria,0
+PAT_000037,4,93,83.2,1,Other,Mild,45,0.1,Insured,1,Cairo,1
+PAT_000038,4,6,54.4,4,Asthma,Moderate,55,1.4,Government,2,Aswan,0
+PAT_000039,4,3,47.9,2,Heart Disease,Mild,44,10.7,Insured,2,Other,0
+PAT_000040,9,57,44.6,1,Diabetes,Mild,65,2.7,Insured,2,Other,0
+PAT_000041,1,17,97.3,3,Hypertension,Moderate,72,6.4,Insured,1,Alexandria,0
+PAT_000042,2,56,62.4,3,Heart Disease,Severe,62,12.5,Insured,1,Alexandria,0
+PAT_000043,2,67,100.0,6,Heart Disease,Moderate,70,2.6,Government,2,Cairo,1
+PAT_000044,4,1,64.3,0,Diabetes,Severe,55,1.1,Insured,0,Other,0
+PAT_000045,6,64,40.9,3,Other,Moderate,67,3.6,Insured,1,Alexandria,1
+PAT_000046,3,17,52.7,5,Hypertension,Moderate,56,11.9,Uninsured,3,Giza,0
+PAT_000047,7,21,99.7,1,Heart Disease,Moderate,39,8.2,Insured,0,Alexandria,0
+PAT_000048,4,29,71.9,3,Asthma,Severe,58,0.3,Government,0,Other,0
+PAT_000049,6,78,64.0,4,Heart Disease,Severe,40,5.9,Government,1,Luxor,0
+PAT_000050,8,0,78.2,2,Hypertension,Mild,90,4.2,Uninsured,1,Other,1
+PAT_000051,5,19,85.0,3,Heart Disease,Severe,49,11.9,Government,0,Giza,0
+PAT_000052,7,34,97.3,7,Diabetes,Severe,64,0.7,Uninsured,2,Cairo,0
+PAT_000053,7,38,100.0,1,Heart Disease,Moderate,54,3.8,Insured,2,Giza,0
+PAT_000054,7,35,67.8,3,Heart Disease,Mild,36,10.6,Government,2,Luxor,0
+PAT_000055,2,4,48.5,3,Asthma,Severe,26,2.6,Uninsured,0,Luxor,0
+PAT_000056,3,10,66.7,1,Diabetes,Severe,66,3.3,Government,3,Alexandria,0
+PAT_000057,2,13,80.2,1,Diabetes,Mild,78,0.4,Government,0,Alexandria,0
+PAT_000058,3,48,55.7,2,Heart Disease,Severe,43,1.6,Uninsured,2,Other,1
+PAT_000059,2,9,55.9,2,Asthma,Mild,30,2.0,Government,3,Aswan,0
+PAT_000060,7,7,81.9,6,Heart Disease,Mild,50,14.5,Government,4,Giza,1
+PAT_000061,2,94,74.0,1,Heart Disease,Moderate,40,1.7,Uninsured,2,Other,0
+PAT_000062,3,0,75.7,3,Hypertension,Moderate,45,3.1,Government,2,Aswan,0
+PAT_000063,2,183,59.8,3,Hypertension,Moderate,64,5.6,Insured,1,Other,0
+PAT_000064,4,33,70.4,4,Asthma,Mild,54,0.9,Government,4,Luxor,0
+PAT_000065,6,52,56.5,2,Other,Severe,42,3.3,Government,3,Alexandria,0
+PAT_000066,1,10,92.8,3,Hypertension,Mild,63,6.7,Insured,3,Alexandria,1
+PAT_000067,1,0,95.7,4,Other,Mild,65,10.1,Insured,2,Other,1
+PAT_000068,3,40,38.1,2,Diabetes,Mild,49,4.9,Government,1,Alexandria,0
+PAT_000069,3,53,56.4,3,Hypertension,Moderate,57,5.5,Insured,3,Cairo,0
+PAT_000070,4,40,45.1,2,Hypertension,Severe,62,0.7,Insured,1,Other,0
+PAT_000071,5,4,62.0,4,Asthma,Moderate,61,14.6,Uninsured,0,Luxor,0
+PAT_000072,2,42,73.3,1,Other,Severe,55,0.7,Insured,3,Other,0
+PAT_000073,8,43,46.0,3,Hypertension,Mild,76,7.5,Uninsured,2,Other,0
+PAT_000074,3,32,56.6,5,Hypertension,Moderate,63,1.5,Insured,3,Alexandria,0
+PAT_000075,1,43,54.9,2,Asthma,Moderate,48,13.6,Insured,3,Luxor,0
+PAT_000076,2,56,79.1,4,Asthma,Moderate,48,6.4,Government,0,Other,0
+PAT_000077,2,28,76.4,2,Other,Mild,46,7.0,Uninsured,3,Alexandria,0
+PAT_000078,4,2,60.6,1,Diabetes,Moderate,64,1.2,Insured,2,Giza,0
+PAT_000079,6,20,78.5,3,Diabetes,Moderate,45,2.9,Insured,2,Luxor,0
+PAT_000080,7,2,64.1,4,Heart Disease,Moderate,48,4.8,Uninsured,3,Aswan,0
+PAT_000081,6,15,69.6,7,Hypertension,Moderate,70,7.3,Insured,1,Cairo,0
+PAT_000082,2,15,100.0,4,Other,Mild,57,0.5,Insured,1,Aswan,0
+PAT_000083,5,2,100.0,6,Hypertension,Moderate,72,16.4,Insured,2,Luxor,0
+PAT_000084,5,12,49.0,4,Other,Mild,66,11.0,Government,1,Other,1
+PAT_000085,4,3,91.6,1,Other,Severe,37,1.6,Government,0,Alexandria,0
+PAT_000086,4,49,91.2,1,Other,Moderate,53,8.7,Government,2,Luxor,0
+PAT_000087,3,88,52.0,7,Hypertension,Mild,69,3.7,Government,4,Cairo,1
+PAT_000088,2,2,91.4,4,Asthma,Severe,36,3.1,Government,2,Luxor,0
+PAT_000089,3,93,100.0,3,Hypertension,Moderate,61,1.9,Uninsured,0,Alexandria,0
+PAT_000090,8,22,52.5,3,Other,Mild,54,4.3,Government,1,Aswan,0
+PAT_000091,5,10,56.6,3,Heart Disease,Moderate,28,6.5,Insured,5,Giza,0
+PAT_000092,0,2,95.4,3,Diabetes,Mild,56,2.6,Government,4,Aswan,1
+PAT_000093,2,20,80.4,1,Other,Severe,42,5.0,Government,4,Alexandria,0
+PAT_000094,5,47,86.0,1,Heart Disease,Severe,37,6.0,Uninsured,4,Alexandria,1
+PAT_000095,4,36,81.8,3,Asthma,Severe,55,6.2,Insured,3,Cairo,0
+PAT_000096,5,1,82.8,0,Other,Moderate,26,0.3,Insured,2,Luxor,0
+PAT_000097,9,2,48.5,3,Heart Disease,Moderate,44,9.8,Government,1,Luxor,0
+PAT_000098,6,15,95.9,3,Other,Moderate,90,3.1,Government,1,Aswan,0
+PAT_000099,3,10,98.4,0,Hypertension,Mild,64,1.5,Government,1,Giza,0
+PAT_000100,7,7,70.4,2,Heart Disease,Moderate,41,1.4,Insured,0,Giza,0
+PAT_000101,8,9,74.1,1,Hypertension,Moderate,76,3.3,Government,1,Cairo,0
+PAT_000102,1,48,44.4,2,Hypertension,Mild,40,10.9,Uninsured,4,Alexandria,0
+PAT_000103,8,79,85.3,4,Heart Disease,Moderate,46,2.4,Government,0,Cairo,0
+PAT_000104,2,15,86.4,4,Diabetes,Severe,37,6.9,Uninsured,1,Luxor,0
+PAT_000105,10,70,73.8,1,Heart Disease,Severe,58,0.5,Uninsured,3,Other,1
+PAT_000106,6,11,97.5,3,Diabetes,Mild,75,3.2,Uninsured,1,Other,0
+PAT_000107,8,19,68.3,3,Other,Mild,40,23.9,Government,2,Other,0
+PAT_000108,1,7,86.3,2,Other,Mild,24,7.4,Government,1,Alexandria,0
+PAT_000109,4,30,54.6,2,Heart Disease,Severe,71,1.2,Insured,2,Cairo,0
+PAT_000110,0,115,74.5,3,Other,Mild,78,3.5,Insured,3,Aswan,0
+PAT_000111,5,27,71.5,2,Asthma,Moderate,25,1.3,Government,1,Luxor,0
+PAT_000112,6,13,79.5,3,Hypertension,Mild,61,2.6,Uninsured,5,Other,1
+PAT_000113,6,31,67.6,2,Hypertension,Moderate,58,7.6,Government,5,Giza,1
+PAT_000114,2,3,72.4,1,Diabetes,Mild,43,7.4,Uninsured,1,Cairo,0
+PAT_000115,1,65,91.5,0,Other,Moderate,34,1.3,Insured,0,Luxor,0
+PAT_000116,2,20,66.3,3,Diabetes,Mild,69,12.8,Government,1,Luxor,0
+PAT_000117,4,17,42.9,4,Hypertension,Moderate,57,4.5,Government,3,Giza,0
+PAT_000118,2,26,100.0,4,Hypertension,Mild,58,2.4,Insured,1,Giza,0
+PAT_000119,2,29,100.0,3,Other,Moderate,45,3.5,Insured,0,Giza,0
+PAT_000120,1,2,49.2,3,Asthma,Severe,42,4.6,Government,3,Other,0
+PAT_000121,3,34,88.8,6,Asthma,Mild,18,4.1,Insured,2,Other,0
+PAT_000122,3,8,64.9,4,Other,Severe,51,3.3,Government,0,Cairo,0
+PAT_000123,3,37,80.3,4,Other,Moderate,76,3.5,Insured,0,Giza,0
+PAT_000124,4,51,80.9,5,Diabetes,Mild,41,1.0,Uninsured,1,Aswan,1
+PAT_000125,5,48,70.3,1,Other,Moderate,32,8.4,Government,2,Luxor,0
+PAT_000126,1,24,59.3,4,Asthma,Mild,61,3.9,Government,1,Giza,0
+PAT_000127,5,22,61.2,2,Other,Moderate,64,0.7,Uninsured,0,Luxor,0
+PAT_000128,3,4,56.7,4,Diabetes,Moderate,46,7.3,Government,3,Alexandria,0
+PAT_000129,1,44,58.4,5,Diabetes,Mild,49,13.5,Insured,0,Alexandria,0
+PAT_000130,2,9,73.7,2,Diabetes,Moderate,58,14.7,Insured,2,Giza,0
+PAT_000131,5,20,60.7,4,Diabetes,Severe,52,2.3,Government,1,Luxor,0
+PAT_000132,4,10,88.6,1,Heart Disease,Severe,70,0.7,Government,1,Alexandria,0
+PAT_000133,4,4,100.0,2,Other,Moderate,90,3.7,Government,3,Giza,0
+PAT_000134,3,29,63.4,4,Hypertension,Severe,29,0.6,Insured,2,Luxor,0
+PAT_000135,2,1,79.8,1,Other,Moderate,73,13.6,Insured,3,Giza,0
+PAT_000136,2,41,85.0,1,Heart Disease,Mild,56,1.0,Insured,3,Other,0
+PAT_000137,3,11,84.4,0,Diabetes,Severe,75,1.5,Uninsured,5,Luxor,0
+PAT_000138,6,0,76.5,3,Heart Disease,Moderate,65,2.6,Government,2,Alexandria,0
+PAT_000139,5,21,89.9,3,Asthma,Moderate,55,2.4,Uninsured,0,Giza,0
+PAT_000140,4,1,84.6,4,Asthma,Moderate,66,7.9,Government,1,Alexandria,0
+PAT_000141,2,9,50.2,2,Other,Severe,49,3.0,Insured,1,Giza,0
+PAT_000142,3,36,92.4,3,Other,Severe,43,0.9,Insured,2,Cairo,0
+PAT_000143,2,1,92.7,6,Hypertension,Moderate,67,1.6,Insured,3,Alexandria,0
+PAT_000144,1,54,59.7,2,Hypertension,Mild,42,3.6,Uninsured,4,Alexandria,1
+PAT_000145,7,0,75.8,2,Asthma,Moderate,64,0.8,Insured,0,Aswan,0
+PAT_000146,5,8,88.7,2,Diabetes,Moderate,55,4.7,Government,1,Other,0
+PAT_000147,3,40,70.8,4,Heart Disease,Mild,20,4.2,Insured,2,Alexandria,0
+PAT_000148,5,11,96.5,1,Hypertension,Moderate,46,6.3,Government,2,Luxor,0
+PAT_000149,3,3,100.0,4,Hypertension,Moderate,60,13.9,Uninsured,3,Giza,0
+PAT_000150,6,13,59.3,3,Diabetes,Mild,48,12.2,Government,1,Cairo,0
+PAT_000151,4,9,47.4,3,Diabetes,Mild,18,14.6,Uninsured,1,Luxor,0
+PAT_000152,5,55,81.1,5,Other,Mild,74,1.4,Government,2,Luxor,0
+PAT_000153,5,11,89.4,3,Heart Disease,Severe,57,0.7,Insured,0,Luxor,0
+PAT_000154,4,46,70.4,1,Diabetes,Mild,61,1.8,Government,3,Luxor,0
+PAT_000155,2,66,100.0,1,Hypertension,Mild,47,11.3,Government,3,Cairo,1
+PAT_000156,5,17,48.2,3,Hypertension,Moderate,62,17.9,Insured,3,Aswan,0
+PAT_000157,4,72,88.9,5,Asthma,Mild,82,9.8,Insured,3,Other,0
+PAT_000158,6,14,62.9,4,Diabetes,Mild,43,0.6,Uninsured,2,Alexandria,0
+PAT_000159,4,99,100.0,2,Other,Mild,80,14.7,Government,5,Luxor,0
+PAT_000160,5,2,100.0,7,Heart Disease,Moderate,60,2.8,Uninsured,3,Alexandria,0
+PAT_000161,0,34,59.7,0,Other,Moderate,41,0.0,Uninsured,1,Alexandria,0
+PAT_000162,8,20,64.0,4,Hypertension,Mild,88,2.9,Insured,4,Luxor,0
+PAT_000163,5,14,92.2,2,Other,Moderate,60,0.2,Insured,2,Aswan,0
+PAT_000164,7,30,67.3,3,Hypertension,Severe,65,3.9,Government,2,Alexandria,0
+PAT_000165,2,36,74.1,1,Hypertension,Mild,50,2.1,Insured,0,Giza,0
+PAT_000166,0,0,75.5,3,Hypertension,Mild,43,3.2,Government,1,Alexandria,1
+PAT_000167,5,5,36.6,1,Hypertension,Mild,57,4.7,Government,2,Other,1
+PAT_000168,4,37,74.7,3,Hypertension,Moderate,78,10.2,Insured,1,Luxor,0
+PAT_000169,4,32,61.2,6,Asthma,Moderate,50,5.4,Government,3,Cairo,0
+PAT_000170,2,101,65.1,3,Other,Mild,54,2.8,Insured,5,Alexandria,0
+PAT_000171,3,42,100.0,2,Asthma,Moderate,76,8.6,Government,2,Aswan,0
+PAT_000172,3,90,49.9,1,Asthma,Mild,50,11.8,Insured,2,Giza,1
+PAT_000173,3,36,91.3,4,Diabetes,Moderate,62,0.6,Government,2,Giza,0
+PAT_000174,3,10,69.4,4,Diabetes,Moderate,68,3.8,Insured,1,Cairo,0
+PAT_000175,2,3,69.4,3,Diabetes,Mild,52,1.7,Uninsured,1,Other,0
+PAT_000176,5,45,90.8,1,Heart Disease,Moderate,59,0.2,Uninsured,3,Cairo,0
+PAT_000177,4,30,81.8,4,Diabetes,Mild,64,5.5,Insured,4,Other,0
+PAT_000178,3,1,86.4,2,Other,Moderate,48,9.9,Government,2,Alexandria,0
+PAT_000179,3,13,94.4,4,Asthma,Mild,67,0.9,Insured,4,Luxor,0
+PAT_000180,3,94,68.4,1,Other,Severe,46,8.4,Government,2,Aswan,0
+PAT_000181,2,20,62.8,5,Diabetes,Mild,44,9.6,Insured,3,Giza,0
+PAT_000182,2,17,53.3,3,Heart Disease,Severe,32,12.3,Government,2,Cairo,0
+PAT_000183,6,18,58.5,1,Heart Disease,Mild,47,1.5,Insured,3,Aswan,0
+PAT_000184,2,7,100.0,2,Asthma,Moderate,42,11.7,Uninsured,2,Other,0
+PAT_000185,1,13,99.9,1,Other,Mild,48,1.9,Insured,3,Luxor,0
+PAT_000186,1,13,48.0,5,Hypertension,Severe,64,4.0,Government,0,Giza,1
+PAT_000187,5,1,48.6,1,Other,Mild,29,0.3,Insured,2,Giza,0
+PAT_000188,4,43,84.6,3,Diabetes,Mild,25,0.2,Government,2,Other,0
+PAT_000189,5,16,85.9,2,Hypertension,Moderate,43,6.4,Government,3,Luxor,0
+PAT_000190,5,51,86.0,3,Heart Disease,Mild,61,2.9,Insured,2,Giza,0
+PAT_000191,4,56,69.9,2,Asthma,Mild,59,1.5,Government,0,Luxor,0
+PAT_000192,5,7,72.5,5,Asthma,Severe,43,1.1,Insured,1,Giza,0
+PAT_000193,3,32,81.6,4,Heart Disease,Severe,72,5.5,Insured,4,Alexandria,0
+PAT_000194,4,19,76.7,5,Diabetes,Mild,45,0.0,Government,2,Other,0
+PAT_000195,6,63,30.6,2,Heart Disease,Severe,61,8.2,Government,2,Luxor,0
+PAT_000196,4,7,70.4,3,Diabetes,Moderate,49,0.4,Government,1,Aswan,0
+PAT_000197,2,33,58.0,2,Hypertension,Mild,41,1.1,Insured,2,Alexandria,0
+PAT_000198,3,28,78.5,1,Heart Disease,Moderate,45,2.4,Insured,1,Aswan,0
+PAT_000199,5,10,100.0,3,Diabetes,Moderate,66,3.3,Insured,2,Other,0
+PAT_000200,3,4,82.3,1,Hypertension,Severe,60,2.2,Government,1,Giza,0
+PAT_000201,2,31,68.7,7,Heart Disease,Mild,69,1.9,Uninsured,2,Aswan,1
+PAT_000202,4,40,93.4,6,Asthma,Moderate,60,16.6,Government,1,Alexandria,0
+PAT_000203,4,11,84.7,3,Heart Disease,Mild,30,5.1,Insured,3,Luxor,1
+PAT_000204,5,31,83.4,4,Other,Mild,86,0.1,Insured,1,Cairo,0
+PAT_000205,3,15,87.1,1,Heart Disease,Mild,60,2.8,Insured,2,Aswan,0
+PAT_000206,7,37,100.0,1,Other,Severe,62,10.4,Insured,1,Cairo,0
+PAT_000207,4,6,52.4,2,Hypertension,Severe,49,1.8,Insured,0,Other,0
+PAT_000208,5,66,84.5,3,Heart Disease,Moderate,71,0.5,Government,1,Aswan,0
+PAT_000209,2,10,56.5,3,Hypertension,Moderate,38,7.1,Government,2,Aswan,0
+PAT_000210,9,13,86.1,1,Hypertension,Mild,64,4.7,Uninsured,0,Luxor,0
+PAT_000211,2,1,56.6,4,Diabetes,Mild,23,4.2,Uninsured,2,Giza,0
+PAT_000212,1,3,66.7,1,Hypertension,Mild,65,0.3,Insured,2,Alexandria,0
+PAT_000213,3,21,69.1,3,Hypertension,Mild,38,0.8,Government,0,Alexandria,0
+PAT_000214,6,9,94.5,3,Heart Disease,Moderate,59,4.9,Insured,1,Alexandria,0
+PAT_000215,1,54,93.4,1,Heart Disease,Moderate,75,1.2,Government,2,Other,0
+PAT_000216,2,0,50.1,2,Asthma,Mild,67,3.5,Uninsured,0,Giza,1
+PAT_000217,8,14,76.1,4,Diabetes,Mild,73,3.9,Insured,4,Cairo,0
+PAT_000218,7,12,60.8,2,Hypertension,Mild,71,1.7,Government,4,Alexandria,0
+PAT_000219,3,0,49.8,0,Diabetes,Moderate,47,14.8,Insured,1,Cairo,0
+PAT_000220,1,3,70.7,4,Other,Severe,63,9.2,Uninsured,2,Giza,0
+PAT_000221,6,16,68.8,0,Hypertension,Moderate,29,6.4,Uninsured,3,Other,0
+PAT_000222,4,20,100.0,2,Diabetes,Severe,44,0.4,Insured,4,Giza,0
+PAT_000223,5,15,83.7,5,Asthma,Moderate,75,0.6,Uninsured,3,Luxor,0
+PAT_000224,3,22,47.4,1,Asthma,Mild,49,3.4,Government,1,Alexandria,1
+PAT_000225,3,27,63.7,5,Hypertension,Mild,26,0.9,Government,3,Other,0
+PAT_000226,5,0,95.4,4,Other,Severe,85,19.1,Insured,1,Luxor,0
+PAT_000227,5,18,100.0,4,Asthma,Moderate,63,0.9,Government,1,Alexandria,0
+PAT_000228,4,99,43.3,3,Asthma,Mild,66,3.3,Insured,1,Giza,1
+PAT_000229,6,21,37.4,6,Other,Moderate,40,2.3,Insured,3,Giza,0
+PAT_000230,3,33,100.0,2,Diabetes,Moderate,59,5.1,Insured,0,Aswan,0
+PAT_000231,4,11,82.8,4,Asthma,Moderate,58,0.7,Insured,3,Aswan,0
+PAT_000232,2,44,57.6,2,Heart Disease,Severe,42,2.8,Insured,0,Giza,0
+PAT_000233,7,44,85.7,5,Asthma,Moderate,52,1.6,Government,2,Giza,0
+PAT_000234,10,22,22.3,3,Diabetes,Moderate,32,10.9,Insured,0,Cairo,1
+PAT_000235,4,111,75.1,3,Diabetes,Mild,49,0.2,Insured,0,Cairo,1
+PAT_000236,4,4,81.6,3,Hypertension,Mild,69,12.3,Insured,0,Luxor,1
+PAT_000237,3,0,93.5,1,Heart Disease,Mild,43,8.9,Government,1,Aswan,0
+PAT_000238,5,44,54.7,3,Diabetes,Mild,83,1.8,Government,1,Aswan,0
+PAT_000239,5,49,76.7,6,Other,Moderate,33,7.8,Insured,3,Giza,0
+PAT_000240,5,3,56.5,3,Heart Disease,Moderate,51,0.2,Insured,1,Giza,0
+PAT_000241,2,9,80.1,1,Heart Disease,Mild,45,17.0,Insured,0,Luxor,1
+PAT_000242,2,0,57.1,3,Other,Severe,52,3.7,Insured,3,Other,0
+PAT_000243,5,10,66.8,3,Asthma,Mild,75,1.8,Insured,2,Other,1
+PAT_000244,2,44,55.1,2,Other,Mild,40,2.3,Uninsured,1,Other,0
+PAT_000245,1,21,88.0,3,Other,Mild,48,0.3,Insured,1,Aswan,1
+PAT_000246,6,12,92.2,0,Asthma,Mild,64,22.7,Uninsured,3,Cairo,1
+PAT_000247,4,13,70.3,8,Asthma,Mild,56,0.2,Insured,3,Other,0
+PAT_000248,3,0,75.8,1,Asthma,Moderate,57,5.3,Government,1,Alexandria,0
+PAT_000249,5,10,46.0,1,Asthma,Moderate,40,2.9,Government,2,Luxor,1
+PAT_000250,5,31,69.0,3,Asthma,Severe,53,14.9,Uninsured,3,Other,0
+PAT_000251,1,109,74.0,2,Other,Mild,71,1.4,Insured,2,Alexandria,0
+PAT_000252,5,56,100.0,2,Hypertension,Mild,30,3.8,Insured,1,Other,0
+PAT_000253,7,0,52.8,3,Hypertension,Mild,44,3.3,Uninsured,2,Cairo,0
+PAT_000254,5,68,100.0,4,Diabetes,Moderate,27,6.1,Government,1,Cairo,0
+PAT_000255,4,45,94.9,3,Hypertension,Mild,63,0.4,Uninsured,2,Other,0
+PAT_000256,4,45,80.6,7,Hypertension,Severe,73,1.1,Government,4,Alexandria,0
+PAT_000257,0,18,100.0,3,Other,Moderate,52,1.2,Government,1,Luxor,0
+PAT_000258,2,15,82.4,3,Asthma,Moderate,39,6.7,Insured,0,Alexandria,0
+PAT_000259,5,10,82.8,3,Asthma,Moderate,40,1.0,Uninsured,1,Luxor,1
+PAT_000260,2,2,73.9,5,Other,Mild,50,4.3,Insured,4,Other,1
+PAT_000261,5,7,99.5,5,Hypertension,Mild,50,1.2,Insured,2,Luxor,0
+PAT_000262,0,8,96.9,4,Other,Mild,68,9.9,Uninsured,0,Giza,0
+PAT_000263,2,19,62.5,4,Diabetes,Moderate,44,14.3,Insured,1,Aswan,0
+PAT_000264,1,41,48.6,2,Asthma,Mild,61,3.7,Government,0,Aswan,0
+PAT_000265,2,19,70.9,6,Heart Disease,Mild,50,2.2,Insured,3,Cairo,1
+PAT_000266,4,1,59.0,3,Diabetes,Severe,43,1.3,Uninsured,1,Giza,0
+PAT_000267,3,94,73.7,2,Diabetes,Mild,50,0.3,Government,2,Aswan,0
+PAT_000268,4,85,99.7,6,Other,Severe,60,1.6,Government,2,Other,0
+PAT_000269,4,46,65.9,4,Hypertension,Moderate,68,5.3,Insured,3,Luxor,0
+PAT_000270,7,142,74.1,3,Asthma,Mild,51,3.8,Government,2,Luxor,0
+PAT_000271,1,23,76.2,3,Heart Disease,Mild,36,14.4,Uninsured,1,Alexandria,0
+PAT_000272,4,98,92.0,6,Diabetes,Mild,69,2.5,Uninsured,4,Alexandria,1
+PAT_000273,6,2,30.1,4,Heart Disease,Moderate,41,5.9,Insured,2,Luxor,0
+PAT_000274,5,13,62.9,2,Hypertension,Moderate,58,3.4,Uninsured,2,Other,0
+PAT_000275,1,7,79.2,1,Hypertension,Moderate,54,3.6,Government,1,Luxor,0
+PAT_000276,6,6,99.0,3,Heart Disease,Severe,52,1.6,Government,4,Alexandria,0
+PAT_000277,4,4,65.2,4,Asthma,Moderate,47,3.0,Government,1,Aswan,0
+PAT_000278,7,29,37.5,5,Hypertension,Mild,64,3.2,Uninsured,3,Cairo,1
+PAT_000279,4,45,87.4,6,Heart Disease,Mild,18,6.1,Insured,2,Alexandria,0
+PAT_000280,5,25,62.3,2,Diabetes,Severe,72,14.1,Insured,1,Other,0
+PAT_000281,6,4,51.2,4,Heart Disease,Mild,41,2.0,Insured,1,Aswan,0
+PAT_000282,4,49,62.5,4,Heart Disease,Mild,61,0.2,Government,0,Aswan,0
+PAT_000283,5,30,71.3,0,Other,Moderate,60,3.4,Government,1,Aswan,0
+PAT_000284,1,14,62.9,4,Hypertension,Moderate,74,3.9,Insured,1,Giza,0
+PAT_000285,4,33,30.9,5,Asthma,Severe,57,0.9,Uninsured,1,Giza,0
+PAT_000286,3,9,92.9,2,Asthma,Moderate,42,7.1,Uninsured,3,Aswan,0
+PAT_000287,1,12,100.0,5,Other,Mild,30,21.0,Uninsured,2,Other,0
+PAT_000288,7,74,88.0,4,Asthma,Severe,49,14.6,Insured,3,Luxor,0
+PAT_000289,2,10,52.2,5,Heart Disease,Mild,25,1.1,Insured,0,Other,0
+PAT_000290,3,19,71.0,2,Other,Mild,45,10.4,Insured,1,Giza,0
+PAT_000291,4,66,74.9,2,Diabetes,Moderate,50,6.1,Insured,1,Alexandria,0
+PAT_000292,3,36,87.0,0,Hypertension,Mild,44,3.0,Insured,5,Giza,0
+PAT_000293,7,1,88.4,4,Hypertension,Moderate,55,3.9,Insured,5,Luxor,0
+PAT_000294,1,4,60.3,1,Hypertension,Mild,51,9.5,Government,3,Cairo,0
+PAT_000295,4,0,76.6,2,Heart Disease,Moderate,50,3.3,Insured,3,Giza,0
+PAT_000296,7,29,84.1,3,Diabetes,Mild,18,2.3,Government,2,Other,0
+PAT_000297,4,17,100.0,2,Other,Moderate,35,3.4,Insured,2,Other,0
+PAT_000298,6,4,89.1,2,Other,Severe,64,4.3,Insured,2,Aswan,0
+PAT_000299,3,95,90.8,1,Hypertension,Mild,67,1.0,Insured,0,Aswan,1
+PAT_000300,8,22,76.7,3,Diabetes,Mild,27,11.6,Insured,2,Aswan,1
+PAT_000301,6,8,100.0,4,Diabetes,Mild,42,5.6,Government,1,Cairo,0
+PAT_000302,1,20,83.2,6,Diabetes,Mild,71,5.0,Insured,2,Luxor,0
+PAT_000303,4,34,57.8,3,Asthma,Moderate,44,0.5,Government,2,Alexandria,0
+PAT_000304,3,2,100.0,2,Asthma,Moderate,53,4.6,Government,4,Other,0
+PAT_000305,3,9,89.0,3,Hypertension,Mild,76,0.6,Uninsured,4,Other,0
+PAT_000306,5,49,66.1,1,Diabetes,Mild,49,0.4,Uninsured,2,Luxor,0
+PAT_000307,4,18,65.4,2,Diabetes,Mild,47,3.7,Government,2,Cairo,0
+PAT_000308,5,23,80.9,1,Other,Moderate,52,2.6,Insured,4,Aswan,0
+PAT_000309,1,17,84.3,3,Other,Mild,82,4.4,Government,2,Luxor,0
+PAT_000310,4,1,78.9,4,Hypertension,Severe,61,0.5,Insured,4,Alexandria,0
+PAT_000311,3,5,81.2,2,Diabetes,Moderate,55,2.8,Insured,0,Aswan,0
+PAT_000312,3,17,100.0,2,Hypertension,Mild,47,1.0,Uninsured,0,Alexandria,0
+PAT_000313,5,7,96.4,3,Other,Moderate,63,21.8,Uninsured,2,Giza,1
+PAT_000314,2,1,78.8,2,Other,Severe,64,4.1,Government,2,Alexandria,0
+PAT_000315,3,55,93.8,2,Asthma,Moderate,38,5.8,Insured,3,Aswan,0
+PAT_000316,6,119,54.3,3,Hypertension,Mild,65,2.0,Government,3,Giza,1
+PAT_000317,6,47,83.0,1,Hypertension,Mild,52,0.5,Insured,4,Aswan,1
+PAT_000318,5,57,100.0,6,Diabetes,Severe,55,18.6,Insured,1,Other,0
+PAT_000319,5,8,70.6,2,Diabetes,Moderate,41,1.7,Insured,2,Aswan,0
+PAT_000320,5,97,58.0,2,Asthma,Moderate,49,2.8,Uninsured,1,Giza,0
+PAT_000321,2,6,62.0,2,Heart Disease,Severe,39,5.2,Insured,1,Alexandria,0
+PAT_000322,5,90,53.2,4,Heart Disease,Severe,38,0.1,Uninsured,5,Other,0
+PAT_000323,5,157,59.3,1,Heart Disease,Severe,60,8.3,Government,1,Cairo,1
+PAT_000324,4,37,67.6,2,Hypertension,Mild,49,3.8,Uninsured,3,Cairo,1
+PAT_000325,3,119,46.9,4,Hypertension,Moderate,35,1.6,Uninsured,1,Cairo,1
+PAT_000326,2,25,75.3,3,Other,Moderate,87,0.3,Government,0,Cairo,0
+PAT_000327,3,9,93.0,3,Hypertension,Moderate,38,0.9,Government,1,Luxor,0
+PAT_000328,3,17,56.8,3,Hypertension,Moderate,71,11.3,Uninsured,0,Cairo,0
+PAT_000329,5,27,100.0,6,Hypertension,Mild,32,5.8,Insured,1,Giza,0
+PAT_000330,6,2,85.2,3,Asthma,Moderate,61,1.4,Government,3,Cairo,0
+PAT_000331,4,29,95.6,3,Hypertension,Moderate,51,0.3,Uninsured,2,Aswan,0
+PAT_000332,3,119,61.8,1,Diabetes,Mild,45,5.9,Insured,1,Cairo,1
+PAT_000333,5,6,92.1,2,Diabetes,Moderate,57,4.2,Insured,3,Alexandria,0
+PAT_000334,7,47,53.2,4,Other,Mild,55,2.6,Government,3,Giza,0
+PAT_000335,5,71,92.8,3,Asthma,Mild,42,2.3,Insured,0,Giza,0
+PAT_000336,3,86,78.4,3,Diabetes,Mild,42,1.2,Government,2,Other,1
+PAT_000337,5,96,86.1,2,Asthma,Moderate,31,5.5,Insured,1,Luxor,1
+PAT_000338,7,22,51.5,3,Asthma,Moderate,59,17.6,Government,2,Aswan,0
+PAT_000339,7,113,57.1,1,Other,Moderate,36,1.0,Insured,0,Giza,0
+PAT_000340,3,42,86.9,2,Asthma,Moderate,55,4.5,Uninsured,3,Alexandria,0
+PAT_000341,7,5,56.0,2,Hypertension,Severe,63,2.8,Government,2,Cairo,0
+PAT_000342,4,19,84.3,3,Asthma,Mild,58,3.0,Uninsured,4,Giza,1
+PAT_000343,2,38,47.7,5,Other,Mild,44,1.5,Uninsured,1,Alexandria,0
+PAT_000344,5,8,92.0,3,Other,Severe,68,8.7,Insured,4,Cairo,1
+PAT_000345,3,30,50.3,6,Other,Mild,48,3.3,Insured,1,Luxor,0
+PAT_000346,3,32,86.0,2,Diabetes,Severe,34,3.9,Insured,1,Giza,0
+PAT_000347,3,5,87.5,5,Hypertension,Severe,50,1.8,Government,0,Giza,0
+PAT_000348,4,24,61.1,6,Diabetes,Moderate,63,1.0,Insured,4,Alexandria,0
+PAT_000349,1,44,86.6,6,Heart Disease,Severe,44,0.4,Insured,4,Other,1
+PAT_000350,3,20,80.2,3,Hypertension,Mild,68,6.3,Uninsured,2,Aswan,0
+PAT_000351,7,0,64.2,4,Asthma,Mild,43,1.1,Government,2,Luxor,0
+PAT_000352,3,0,54.8,3,Other,Moderate,45,5.9,Government,2,Aswan,0
+PAT_000353,5,13,35.7,2,Heart Disease,Mild,39,2.5,Insured,2,Giza,1
+PAT_000354,2,78,82.0,5,Hypertension,Severe,65,2.7,Insured,4,Aswan,1
+PAT_000355,3,7,43.7,4,Diabetes,Mild,54,3.2,Government,0,Cairo,0
+PAT_000356,1,30,76.9,2,Other,Moderate,40,2.3,Insured,4,Luxor,0
+PAT_000357,5,7,69.7,0,Diabetes,Moderate,49,0.5,Government,1,Aswan,0
+PAT_000358,4,11,88.6,0,Hypertension,Moderate,18,1.9,Government,1,Cairo,0
+PAT_000359,3,56,69.0,5,Hypertension,Mild,66,5.4,Government,2,Alexandria,0
+PAT_000360,7,39,68.4,6,Heart Disease,Mild,52,5.5,Insured,3,Aswan,0
+PAT_000361,4,3,89.6,1,Asthma,Severe,18,1.7,Government,2,Luxor,0
+PAT_000362,7,16,81.7,2,Diabetes,Mild,33,3.1,Government,7,Cairo,0
+PAT_000363,5,0,81.3,5,Heart Disease,Severe,48,1.1,Uninsured,5,Aswan,0
+PAT_000364,2,19,84.4,4,Other,Moderate,35,1.2,Insured,2,Alexandria,0
+PAT_000365,1,32,44.3,3,Asthma,Moderate,66,0.1,Insured,3,Aswan,0
+PAT_000366,6,3,90.1,2,Heart Disease,Moderate,61,11.4,Insured,2,Cairo,0
+PAT_000367,2,10,87.2,0,Diabetes,Mild,60,1.2,Uninsured,2,Aswan,0
+PAT_000368,3,15,54.7,4,Hypertension,Moderate,18,1.3,Uninsured,2,Luxor,0
+PAT_000369,3,75,70.1,5,Other,Severe,47,1.6,Insured,2,Giza,0
+PAT_000370,3,149,74.2,2,Diabetes,Moderate,44,0.7,Uninsured,2,Cairo,0
+PAT_000371,4,1,72.3,3,Asthma,Severe,40,5.1,Insured,1,Cairo,0
+PAT_000372,9,42,81.7,7,Asthma,Moderate,48,0.4,Government,0,Cairo,0
+PAT_000373,4,13,100.0,5,Hypertension,Mild,38,0.7,Government,5,Cairo,0
+PAT_000374,4,14,96.6,3,Hypertension,Mild,58,5.2,Insured,5,Aswan,1
+PAT_000375,7,42,48.8,1,Other,Severe,66,2.1,Insured,1,Luxor,0
+PAT_000376,7,75,87.4,3,Other,Mild,65,6.2,Insured,2,Alexandria,1
+PAT_000377,4,90,100.0,4,Hypertension,Severe,52,4.1,Government,0,Luxor,1
+PAT_000378,3,25,82.7,1,Hypertension,Severe,84,1.5,Government,1,Cairo,0
+PAT_000379,6,13,96.8,3,Asthma,Mild,72,5.3,Government,2,Other,0
+PAT_000380,6,46,100.0,3,Hypertension,Mild,53,0.6,Insured,0,Aswan,1
+PAT_000381,0,8,95.5,4,Heart Disease,Moderate,47,3.8,Government,2,Other,0
+PAT_000382,3,24,80.0,1,Diabetes,Mild,75,2.9,Insured,4,Aswan,0
+PAT_000383,5,13,95.9,2,Hypertension,Moderate,70,1.6,Government,3,Cairo,0
+PAT_000384,4,32,77.9,3,Other,Moderate,33,4.6,Insured,3,Aswan,0
+PAT_000385,3,8,75.5,2,Heart Disease,Moderate,71,10.3,Government,5,Cairo,0
+PAT_000386,3,6,68.0,1,Other,Moderate,52,34.1,Uninsured,3,Luxor,0
+PAT_000387,7,75,100.0,1,Heart Disease,Mild,42,4.7,Government,6,Giza,0
+PAT_000388,3,3,58.6,3,Hypertension,Moderate,25,2.6,Government,1,Aswan,0
+PAT_000389,3,21,100.0,0,Diabetes,Mild,50,1.3,Insured,4,Cairo,0
+PAT_000390,3,7,85.0,3,Other,Mild,54,1.5,Insured,0,Other,1
+PAT_000391,6,1,47.0,1,Heart Disease,Moderate,78,3.3,Government,2,Cairo,0
+PAT_000392,3,1,82.4,1,Asthma,Severe,69,2.3,Insured,4,Other,0
+PAT_000393,6,5,33.0,7,Hypertension,Mild,46,12.3,Insured,2,Aswan,0
+PAT_000394,2,60,87.5,3,Diabetes,Moderate,60,2.3,Uninsured,3,Alexandria,0
+PAT_000395,7,9,92.7,2,Hypertension,Moderate,67,2.3,Uninsured,0,Other,0
+PAT_000396,4,90,63.2,4,Asthma,Mild,56,2.4,Insured,0,Cairo,0
+PAT_000397,4,26,77.5,4,Diabetes,Mild,46,9.1,Insured,2,Aswan,0
+PAT_000398,1,17,100.0,0,Asthma,Severe,47,5.3,Insured,5,Cairo,1
+PAT_000399,5,26,64.9,3,Hypertension,Moderate,60,4.8,Uninsured,1,Alexandria,0
+PAT_000400,6,21,53.8,3,Heart Disease,Moderate,61,2.0,Government,1,Giza,0
+PAT_000401,1,42,100.0,7,Hypertension,Moderate,50,8.5,Government,2,Alexandria,0
+PAT_000402,5,9,100.0,3,Hypertension,Mild,18,0.2,Government,2,Luxor,0
+PAT_000403,5,13,75.1,2,Hypertension,Moderate,35,10.2,Insured,1,Aswan,0
+PAT_000404,1,67,95.2,4,Other,Moderate,64,3.6,Government,0,Alexandria,0
+PAT_000405,3,87,100.0,2,Asthma,Moderate,23,2.5,Uninsured,3,Giza,0
+PAT_000406,4,66,60.2,2,Asthma,Mild,72,3.4,Insured,1,Cairo,0
+PAT_000407,1,16,65.3,3,Asthma,Mild,70,5.5,Government,1,Aswan,0
+PAT_000408,2,45,99.6,0,Other,Mild,55,0.1,Government,1,Other,0
+PAT_000409,4,19,100.0,0,Heart Disease,Severe,63,10.3,Government,2,Alexandria,0
+PAT_000410,4,20,86.3,3,Hypertension,Moderate,62,3.0,Government,2,Giza,0
+PAT_000411,5,6,57.4,4,Heart Disease,Moderate,53,2.1,Insured,2,Alexandria,0
+PAT_000412,5,26,100.0,6,Other,Mild,34,0.7,Insured,0,Luxor,1
+PAT_000413,1,6,64.4,4,Asthma,Mild,69,2.9,Government,3,Aswan,0
+PAT_000414,4,12,68.3,2,Hypertension,Moderate,76,3.4,Insured,4,Cairo,1
+PAT_000415,3,57,81.8,2,Diabetes,Moderate,36,2.6,Uninsured,1,Giza,0
+PAT_000416,3,6,100.0,8,Diabetes,Moderate,33,5.7,Government,5,Alexandria,1
+PAT_000417,6,2,92.1,4,Heart Disease,Mild,52,2.7,Government,2,Aswan,0
+PAT_000418,3,2,83.3,3,Asthma,Moderate,45,16.3,Uninsured,1,Alexandria,0
+PAT_000419,3,84,84.3,1,Diabetes,Mild,57,4.6,Government,3,Aswan,0
+PAT_000420,2,21,75.9,2,Heart Disease,Mild,73,8.2,Government,2,Luxor,0
+PAT_000421,6,15,86.2,1,Other,Moderate,21,0.6,Government,1,Alexandria,0
+PAT_000422,4,49,24.4,3,Heart Disease,Mild,78,2.5,Insured,2,Luxor,0
+PAT_000423,3,54,69.1,4,Heart Disease,Mild,48,2.1,Insured,1,Other,1
+PAT_000424,4,12,79.8,0,Heart Disease,Moderate,62,4.2,Insured,4,Other,0
+PAT_000425,5,35,52.0,2,Hypertension,Moderate,64,9.9,Insured,3,Giza,0
+PAT_000426,6,44,82.7,5,Heart Disease,Severe,66,0.4,Insured,3,Luxor,0
+PAT_000427,7,31,70.9,5,Heart Disease,Moderate,55,0.4,Insured,5,Aswan,1
+PAT_000428,4,4,100.0,3,Hypertension,Mild,59,9.5,Uninsured,1,Giza,0
+PAT_000429,4,62,100.0,1,Hypertension,Mild,59,1.2,Government,3,Alexandria,1
+PAT_000430,6,23,65.7,3,Other,Severe,45,5.5,Insured,3,Alexandria,0
+PAT_000431,3,9,72.0,2,Asthma,Moderate,28,3.9,Government,5,Aswan,0
+PAT_000432,4,16,73.5,5,Diabetes,Moderate,36,8.9,Government,2,Cairo,0
+PAT_000433,6,1,66.0,1,Diabetes,Mild,53,0.7,Insured,0,Cairo,0
+PAT_000434,6,4,78.9,3,Heart Disease,Moderate,43,0.7,Government,2,Alexandria,0
+PAT_000435,3,43,59.8,3,Other,Mild,43,4.1,Uninsured,4,Aswan,0
+PAT_000436,2,0,52.4,4,Heart Disease,Moderate,81,14.6,Insured,1,Cairo,0
+PAT_000437,8,16,87.5,2,Diabetes,Severe,67,2.7,Government,4,Luxor,0
+PAT_000438,4,22,87.6,2,Hypertension,Severe,51,2.0,Insured,2,Alexandria,0
+PAT_000439,4,1,58.9,1,Asthma,Moderate,65,4.7,Government,1,Other,0
+PAT_000440,4,108,92.9,0,Other,Moderate,48,13.3,Insured,2,Luxor,0
+PAT_000441,1,7,62.4,2,Hypertension,Severe,56,9.1,Government,2,Aswan,0
+PAT_000442,10,10,80.1,2,Asthma,Moderate,61,27.0,Uninsured,2,Other,1
+PAT_000443,6,10,91.4,1,Other,Mild,48,0.1,Government,3,Luxor,0
+PAT_000444,1,7,74.3,5,Other,Moderate,44,0.6,Insured,4,Cairo,1
+PAT_000445,8,0,84.1,7,Diabetes,Mild,73,4.7,Government,2,Cairo,0
+PAT_000446,6,39,64.7,2,Hypertension,Moderate,64,8.6,Government,0,Other,0
+PAT_000447,3,102,71.1,2,Other,Moderate,21,1.7,Uninsured,2,Giza,0
+PAT_000448,0,7,70.9,2,Other,Moderate,44,1.4,Government,2,Alexandria,1
+PAT_000449,4,32,60.1,1,Asthma,Mild,43,7.7,Uninsured,1,Other,1
+PAT_000450,5,40,71.5,2,Diabetes,Mild,45,0.3,Government,1,Aswan,0
+PAT_000451,2,56,44.0,2,Heart Disease,Moderate,67,2.3,Uninsured,1,Alexandria,0
+PAT_000452,2,16,65.2,5,Diabetes,Severe,55,3.5,Government,1,Luxor,0
+PAT_000453,4,10,69.3,0,Heart Disease,Moderate,34,4.1,Government,2,Aswan,0
+PAT_000454,3,11,69.9,3,Hypertension,Mild,49,6.5,Uninsured,1,Aswan,0
+PAT_000455,7,37,70.2,2,Hypertension,Severe,63,2.2,Insured,2,Cairo,0
+PAT_000456,7,50,73.8,5,Other,Severe,51,4.7,Uninsured,4,Luxor,0
+PAT_000457,3,6,84.6,3,Hypertension,Mild,45,4.4,Government,4,Cairo,1
+PAT_000458,7,13,92.5,5,Other,Mild,59,4.0,Insured,2,Cairo,0
+PAT_000459,1,69,62.0,6,Diabetes,Moderate,79,5.1,Uninsured,2,Giza,1
+PAT_000460,2,49,50.9,3,Hypertension,Severe,61,1.5,Government,2,Cairo,0
+PAT_000461,3,125,54.2,5,Diabetes,Severe,74,0.4,Insured,0,Alexandria,0
+PAT_000462,3,42,65.3,2,Diabetes,Severe,46,0.6,Government,1,Aswan,0
+PAT_000463,2,14,68.0,0,Hypertension,Moderate,54,1.3,Insured,0,Cairo,0
+PAT_000464,0,26,59.6,6,Diabetes,Moderate,54,3.5,Insured,1,Other,0
+PAT_000465,1,32,49.1,5,Hypertension,Mild,56,9.2,Government,1,Alexandria,1
+PAT_000466,3,2,65.9,3,Hypertension,Mild,61,6.0,Insured,3,Luxor,0
+PAT_000467,4,23,78.6,6,Hypertension,Moderate,41,7.8,Insured,2,Aswan,0
+PAT_000468,3,37,86.9,3,Heart Disease,Moderate,64,2.2,Government,2,Other,0
+PAT_000469,5,5,63.9,1,Diabetes,Moderate,30,2.6,Insured,3,Other,0
+PAT_000470,6,45,66.7,0,Asthma,Moderate,34,2.5,Government,1,Luxor,0
+PAT_000471,3,26,56.5,2,Hypertension,Mild,87,1.1,Government,6,Other,0
+PAT_000472,2,91,74.4,2,Diabetes,Moderate,47,0.3,Insured,2,Alexandria,0
+PAT_000473,3,1,58.0,4,Other,Mild,65,4.5,Insured,4,Luxor,0
+PAT_000474,3,9,86.5,5,Hypertension,Moderate,80,22.6,Government,2,Other,0
+PAT_000475,3,27,39.3,1,Hypertension,Moderate,20,0.9,Uninsured,0,Luxor,0
+PAT_000476,6,10,67.8,4,Asthma,Moderate,71,0.2,Insured,3,Luxor,0
+PAT_000477,7,37,81.0,3,Heart Disease,Severe,64,7.6,Government,1,Cairo,0
+PAT_000478,2,42,78.7,2,Heart Disease,Mild,79,1.5,Insured,1,Cairo,0
+PAT_000479,4,3,100.0,3,Hypertension,Moderate,37,8.8,Government,2,Cairo,0
+PAT_000480,3,21,82.0,2,Diabetes,Mild,76,6.1,Insured,1,Other,1
+PAT_000481,6,21,54.9,3,Other,Moderate,43,14.6,Insured,3,Aswan,0
+PAT_000482,8,13,73.1,5,Other,Severe,70,2.6,Insured,2,Alexandria,0
+PAT_000483,5,81,39.5,2,Diabetes,Moderate,54,5.4,Government,4,Other,1
+PAT_000484,4,52,73.4,5,Hypertension,Severe,66,3.1,Government,0,Cairo,0
+PAT_000485,1,35,58.3,1,Other,Mild,55,5.0,Government,2,Luxor,0
+PAT_000486,2,37,93.3,0,Heart Disease,Severe,27,3.0,Insured,2,Other,0
+PAT_000487,5,18,64.0,4,Diabetes,Mild,18,1.0,Insured,2,Luxor,0
+PAT_000488,5,76,72.7,6,Asthma,Severe,58,3.5,Insured,3,Luxor,0
+PAT_000489,3,35,62.3,4,Hypertension,Mild,51,3.8,Uninsured,3,Luxor,1
+PAT_000490,1,39,100.0,3,Diabetes,Mild,60,8.3,Uninsured,0,Giza,0
+PAT_000491,1,59,68.6,5,Other,Moderate,51,6.6,Government,2,Aswan,0
+PAT_000492,4,9,100.0,2,Hypertension,Severe,85,5.5,Insured,2,Alexandria,0
+PAT_000493,8,49,91.3,2,Heart Disease,Mild,58,0.6,Government,3,Alexandria,0
+PAT_000494,3,6,84.6,2,Hypertension,Mild,48,6.4,Insured,3,Cairo,0
+PAT_000495,6,12,82.4,4,Hypertension,Severe,60,3.5,Government,1,Giza,0
+PAT_000496,1,12,82.9,3,Heart Disease,Mild,48,11.2,Insured,1,Other,0
+PAT_000497,4,115,36.4,5,Heart Disease,Mild,56,12.6,Uninsured,2,Other,1
+PAT_000498,4,58,69.4,2,Hypertension,Moderate,36,0.3,Insured,1,Alexandria,0
+PAT_000499,6,36,91.9,2,Heart Disease,Mild,54,8.6,Uninsured,2,Aswan,0

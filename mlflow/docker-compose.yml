@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.9.2
+    container_name: mlflow-server
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow-data:/mlflow
+      - ../mlruns:/mlflow/mlruns
+    environment:
+      - MLFLOW_TRACKING_URI=sqlite:///mlflow/mlflow.db
+      - MLFLOW_DEFAULT_ARTIFACT_ROOT=/mlflow/artifacts
+    command: >
+      mlflow server 
+      --backend-store-uri sqlite:///mlflow/mlflow.db 
+      --default-artifact-root /mlflow/artifacts 
+      --host 0.0.0.0 
+      --port 5000
+    restart: unless-stopped
+
+  # Optional: PostgreSQL backend for production
+  # postgres:
+  #   image: postgres:15
+  #   container_name: mlflow-postgres
+  #   environment:
+  #     POSTGRES_DB: mlflow
+  #     POSTGRES_USER: mlflow
+  #     POSTGRES_PASSWORD: mlflow_password
+  #   volumes:
+  #     - postgres-data:/var/lib/postgresql/data
+  #   ports:
+  #     - "5432:5432"
+
+  # Optional: MinIO for artifact storage
+  # minio:
+  #   image: minio/minio:latest
+  #   container_name: mlflow-minio
+  #   ports:
+  #     - "9000:9000"
+  #     - "9001:9001"
+  #   environment:
+  #     MINIO_ROOT_USER: minio
+  #     MINIO_ROOT_PASSWORD: minio_password
+  #   volumes:
+  #     - minio-data:/data
+  #   command: server /data --console-address ":9001"
+
+volumes:
+  mlflow-data:
+  # postgres-data:
+  # minio-data:
+
+networks:
+  default:
+    name: mlflow-network

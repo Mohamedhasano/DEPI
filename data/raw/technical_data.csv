@@ -1,0 +1,51 @@
+customer_id,tenure,phone_service,multiple_lines,internet_service,online_security,online_backup,device_protection,tech_support,streaming_tv,streaming_movies
+CUST001,24,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes
+CUST002,56,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,No
+CUST003,3,Yes,No,Fiber optic,No,No,No,No,No,No
+CUST004,45,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST005,12,Yes,No,Fiber optic,No,No,Yes,No,Yes,No
+CUST006,67,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST007,1,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service
+CUST008,34,Yes,No,Fiber optic,Yes,Yes,No,Yes,No,Yes
+CUST009,8,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes
+CUST010,52,Yes,No,DSL,Yes,No,Yes,Yes,No,No
+CUST011,18,Yes,Yes,Fiber optic,No,Yes,No,No,Yes,Yes
+CUST012,71,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes
+CUST013,5,Yes,No,Fiber optic,No,No,No,No,No,Yes
+CUST014,29,Yes,Yes,DSL,Yes,Yes,Yes,No,Yes,No
+CUST015,42,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,Yes,Yes
+CUST016,2,Yes,No,Fiber optic,No,No,No,No,No,No
+CUST017,61,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST018,15,Yes,No,Fiber optic,No,No,Yes,No,Yes,No
+CUST019,38,Yes,Yes,DSL,Yes,Yes,No,Yes,No,Yes
+CUST020,7,Yes,No,Fiber optic,No,No,No,No,Yes,Yes
+CUST021,48,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No
+CUST022,22,Yes,No,Fiber optic,No,Yes,No,No,No,Yes
+CUST023,65,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST024,4,Yes,No,Fiber optic,No,No,No,No,Yes,No
+CUST025,33,Yes,No,DSL,Yes,Yes,Yes,No,No,Yes
+CUST026,9,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes
+CUST027,55,Yes,No,DSL,Yes,Yes,Yes,Yes,No,No
+CUST028,19,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes
+CUST029,44,Yes,No,DSL,Yes,Yes,No,Yes,Yes,No
+CUST030,6,Yes,No,Fiber optic,No,No,No,No,No,Yes
+CUST031,70,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST032,14,Yes,No,Fiber optic,No,No,Yes,No,Yes,No
+CUST033,36,Yes,Yes,DSL,Yes,Yes,Yes,No,No,Yes
+CUST034,11,Yes,No,Fiber optic,No,Yes,No,No,Yes,Yes
+CUST035,58,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No
+CUST036,27,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes
+CUST037,3,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service
+CUST038,41,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,Yes
+CUST039,16,Yes,No,Fiber optic,No,No,Yes,No,Yes,No
+CUST040,63,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No,Yes
+CUST041,10,Yes,No,Fiber optic,No,No,No,No,Yes,Yes
+CUST042,47,Yes,Yes,DSL,Yes,Yes,Yes,Yes,Yes,No
+CUST043,21,Yes,No,Fiber optic,No,Yes,No,No,No,Yes
+CUST044,54,Yes,No,DSL,Yes,Yes,Yes,No,Yes,Yes
+CUST045,8,Yes,Yes,Fiber optic,No,No,No,No,Yes,No
+CUST046,39,Yes,No,DSL,Yes,Yes,Yes,Yes,No,Yes
+CUST047,13,Yes,Yes,Fiber optic,No,Yes,Yes,No,Yes,Yes
+CUST048,66,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,No
+CUST049,25,Yes,No,Fiber optic,Yes,No,No,Yes,No,Yes
+CUST050,4,Yes,Yes,Fiber optic,No,No,No,No,Yes,Yes

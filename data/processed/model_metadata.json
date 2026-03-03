@@ -1,0 +1,43 @@
+{
+  "feature_names": [
+    "tenure",
+    "usage_frequency",
+    "avg_call_duration",
+    "data_usage_gb",
+    "complaints_count",
+    "support_tickets",
+    "last_interaction_days",
+    "satisfaction_score",
+    "monthly_charges",
+    "total_charges",
+    "payment_delays",
+    "avg_payment_delay_days",
+    "revenue_per_month",
+    "total_issues",
+    "data_per_usage",
+    "service_count",
+    "is_month_to_month",
+    "is_electronic_check",
+    "phone_service_encoded",
+    "multiple_lines_encoded",
+    "internet_service_encoded",
+    "online_security_encoded",
+    "online_backup_encoded",
+    "device_protection_encoded",
+    "tech_support_encoded",
+    "streaming_tv_encoded",
+    "streaming_movies_encoded",
+    "contract_type_encoded",
+    "payment_method_encoded",
+    "paperless_billing_encoded"
+  ],
+  "best_params": {},
+  "training_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0
+  },
+  "trained_at": "2026-01-16T15:53:10.026506"
+}

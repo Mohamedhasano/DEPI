@@ -1,0 +1,89 @@
+# Alerting Rules for Churn Prediction System
+groups:
+  - name: churn-prediction-alerts
+    rules:
+      # API Health Alerts
+      - alert: APIDown
+        expr: up{job="churn-api"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Churn Prediction API is down"
+          description: "The Churn Prediction API has been unreachable for more than 1 minute."
+
+      - alert: HighAPILatency
+        expr: histogram_quantile(0.95, rate(prediction_latency_seconds_bucket[5m])) > 0.5
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High API latency detected"
+          description: "95th percentile latency is above 500ms for the last 5 minutes."
+
+      - alert: HighErrorRate
+        expr: rate(prediction_errors_total[5m]) / rate(predictions_total[5m]) > 0.05
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High error rate in predictions"
+          description: "Error rate is above 5% for the last 5 minutes."
+
+      # Model Performance Alerts
+      - alert: HighChurnRate
+        expr: avg_over_time(churn_rate_gauge[1h]) > 0.4
+        for: 30m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Unusually high churn rate detected"
+          description: "Average churn rate is above 40% in the last hour."
+
+      - alert: ModelDriftDetected
+        expr: model_drift_score > 0.3
+        for: 15m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Model drift detected"
+          description: "Feature distribution drift score is above threshold."
+
+      # Resource Alerts
+      - alert: HighMemoryUsage
+        expr: process_resident_memory_bytes / 1024 / 1024 > 500
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High memory usage"
+          description: "API is using more than 500MB of memory."
+
+      - alert: HighCPUUsage
+        expr: rate(process_cpu_seconds_total[5m]) > 0.8
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High CPU usage"
+          description: "CPU usage is above 80% for the last 10 minutes."
+
+  - name: infrastructure-alerts
+    rules:
+      - alert: PrometheusTargetMissing
+        expr: up == 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Prometheus target missing"
+          description: "A Prometheus target has been down for more than 5 minutes."
+
+      - alert: DiskSpaceLow
+        expr: (node_filesystem_avail_bytes / node_filesystem_size_bytes) * 100 < 10
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Low disk space"
+          description: "Disk space is below 10%."

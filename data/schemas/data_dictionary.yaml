@@ -1,0 +1,152 @@
+# Telecom Churn Prediction - Data Dictionary
+# ==========================================
+
+technical_data:
+  description: "Network and service technical metrics"
+  columns:
+    - name: customer_id
+      type: string
+      description: "Unique customer identifier"
+      example: "CUST001"
+      
+    - name: tenure
+      type: integer
+      description: "Number of months the customer has stayed with the company"
+      range: [0, 72]
+      
+    - name: phone_service
+      type: categorical
+      description: "Whether the customer has phone service"
+      values: ["Yes", "No"]
+      
+    - name: multiple_lines
+      type: categorical
+      description: "Whether the customer has multiple lines"
+      values: ["Yes", "No", "No phone service"]
+      
+    - name: internet_service
+      type: categorical
+      description: "Customer's internet service provider"
+      values: ["DSL", "Fiber optic", "No"]
+      
+    - name: online_security
+      type: categorical
+      description: "Whether the customer has online security"
+      values: ["Yes", "No", "No internet service"]
+      
+    - name: online_backup
+      type: categorical
+      description: "Whether the customer has online backup"
+      values: ["Yes", "No", "No internet service"]
+      
+    - name: device_protection
+      type: categorical
+      description: "Whether the customer has device protection"
+      values: ["Yes", "No", "No internet service"]
+      
+    - name: tech_support
+      type: categorical
+      description: "Whether the customer has tech support"
+      values: ["Yes", "No", "No internet service"]
+      
+    - name: streaming_tv
+      type: categorical
+      description: "Whether the customer has streaming TV"
+      values: ["Yes", "No", "No internet service"]
+      
+    - name: streaming_movies
+      type: categorical
+      description: "Whether the customer has streaming movies"
+      values: ["Yes", "No", "No internet service"]
+
+behavioral_data:
+  description: "Customer usage patterns and behavior metrics"
+  columns:
+    - name: customer_id
+      type: string
+      description: "Unique customer identifier (foreign key)"
+      
+    - name: usage_frequency
+      type: integer
+      description: "Number of service usage instances per month"
+      range: [0, 100]
+      
+    - name: avg_call_duration
+      type: float
+      description: "Average call duration in minutes"
+      range: [0, 60]
+      
+    - name: data_usage_gb
+      type: float
+      description: "Monthly data usage in gigabytes"
+      range: [0, 500]
+      
+    - name: complaints_count
+      type: integer
+      description: "Total number of complaints filed"
+      range: [0, 20]
+      
+    - name: support_tickets
+      type: integer
+      description: "Number of support tickets opened"
+      range: [0, 15]
+      
+    - name: last_interaction_days
+      type: integer
+      description: "Days since last customer interaction"
+      range: [0, 365]
+      
+    - name: satisfaction_score
+      type: float
+      description: "Customer satisfaction score from surveys"
+      range: [1.0, 5.0]
+
+transaction_data:
+  description: "Billing, payment, and financial information"
+  columns:
+    - name: customer_id
+      type: string
+      description: "Unique customer identifier (foreign key)"
+      
+    - name: contract_type
+      type: categorical
+      description: "The contract term of the customer"
+      values: ["Month-to-month", "One year", "Two year"]
+      
+    - name: payment_method
+      type: categorical
+      description: "Customer's payment method"
+      values: ["Electronic check", "Mailed check", "Bank transfer (automatic)", "Credit card (automatic)"]
+      
+    - name: paperless_billing
+      type: categorical
+      description: "Whether the customer has paperless billing"
+      values: ["Yes", "No"]
+      
+    - name: monthly_charges
+      type: float
+      description: "The amount charged to the customer monthly"
+      range: [18.25, 118.75]
+      
+    - name: total_charges
+      type: float
+      description: "The total amount charged to the customer"
+      range: [18.8, 8684.8]
+      
+    - name: payment_delays
+      type: integer
+      description: "Number of late payments in the last 12 months"
+      range: [0, 12]
+      
+    - name: avg_payment_delay_days
+      type: float
+      description: "Average number of days payment is delayed"
+      range: [0, 30]
+
+target_variable:
+  name: churn
+  type: binary
+  description: "Whether the customer churned (left the service)"
+  values: [0, 1]
+  positive_class: 1
+  interpretation: "1 = Customer churned, 0 = Customer retained"

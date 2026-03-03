@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "environment": {
+      "value": "dev"
+    },
+    "location": {
+      "value": "eastus"
+    },
+    "projectName": {
+      "value": "churnpred"
+    },
+    "tags": {
+      "value": {
+        "project": "telecom-churn-prediction",
+        "environment": "dev",
+        "managedBy": "bicep",
+        "team": "depi",
+        "costCenter": "ml-projects"
+      }
+    },
+    "sqlAdminLogin": {
+      "value": "sqladmin"
+    },
+    "sqlAdminPassword": {
+      "reference": {
+        "keyVault": {
+          "id": "/subscriptions/{subscription-id}/resourceGroups/{rg-name}/providers/Microsoft.KeyVault/vaults/{vault-name}"
+        },
+        "secretName": "sql-admin-password"
+      }
+    },
+    "acrSku": {
+      "value": "Basic"
+    },
+    "enableMLWorkspace": {
+      "value": true
+    },
+    "enableEventHub": {
+      "value": true
+    }
+  }
+}

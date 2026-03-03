@@ -1,0 +1,2 @@
+{"timestamp": "2026-01-16T15:54:41.878870", "type": "single", "customer_id": "HIGH_RISK_001", "prediction": 1, "churn_probability": 0.7320148944854736, "confidence": 0.7320148944854736, "risk_level": "High"}
+{"timestamp": "2026-01-16T15:54:41.947005", "type": "batch", "total_customers": 2, "predicted_churn": 2, "predicted_retain": 0, "churn_rate": 1.0, "avg_churn_probability": 0.6652408838272095, "high_risk_count": 1, "medium_risk_count": 1, "low_risk_count": 0}

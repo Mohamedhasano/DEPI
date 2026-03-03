@@ -1,0 +1,75 @@
+{
+  "metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "specificity": 1.0
+  },
+  "confusion_matrix": {
+    "matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "true_negatives": 7,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "true_positives": 3,
+    "total_actual_positive": 3,
+    "total_actual_negative": 7,
+    "total_predicted_positive": 3,
+    "total_predicted_negative": 7
+  },
+  "threshold_analysis": {
+    "threshold_results": [
+      {
+        "threshold": 0.3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predicted_positive_rate": 0.3
+      },
+      {
+        "threshold": 0.4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predicted_positive_rate": 0.3
+      },
+      {
+        "threshold": 0.5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predicted_positive_rate": 0.3
+      },
+      {
+        "threshold": 0.6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predicted_positive_rate": 0.3
+      },
+      {
+        "threshold": 0.7,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "predicted_positive_rate": 0.3
+      }
+    ],
+    "optimal_threshold": 0.3,
+    "optimal_f1": 1.0
+  },
+  "test_size": 10,
+  "evaluated_at": "2026-01-16T15:53:26.063293",
+  "threshold_used": 0.5
+}

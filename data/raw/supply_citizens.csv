@@ -1,0 +1,501 @@
+card_id,monthly_consumption,months_since_last_use,family_size,monthly_quota,quota_utilization,income_level,card_type,district,governorate,employment_status,complaints_filed,inactive
+CARD_00000000,218.54,1,8,200,100.0,Very Low,Full Support,Rural,Cairo,Employed,1,0
+CARD_00000001,477.82,0,4,200,57.9,Low,Bread Only,Urban,Giza,Unemployed,0,0
+CARD_00000002,379.4,0,5,150,63.5,Very Low,Full Support,Urban,Alexandria,Employed,1,0
+CARD_00000003,319.4,1,9,50,67.8,Very Low,Full Support,Rural,Alexandria,Unemployed,1,0
+CARD_00000004,120.21,1,2,150,69.4,Low,Bread Only,Urban,Luxor,Unemployed,0,0
+CARD_00000005,120.2,0,1,150,58.9,Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000006,76.14,2,3,200,100.0,Medium,Full Support,Rural,Alexandria,Informal,0,0
+CARD_00000007,439.78,1,6,50,74.8,Low,Bread Only,Rural,Luxor,Employed,0,0
+CARD_00000008,320.5,2,1,100,87.1,Above Medium,Full Support,Urban,Cairo,Unemployed,1,0
+CARD_00000009,368.63,1,2,50,68.6,Very Low,Partial Support,Slum,Alexandria,Unemployed,1,0
+CARD_00000010,59.26,0,8,150,43.6,Very Low,Full Support,Rural,Cairo,Employed,0,0
+CARD_00000011,486.46,0,7,150,85.4,Very Low,Partial Support,Slum,Cairo,Informal,0,0
+CARD_00000012,424.6,2,3,150,41.8,Very Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000013,145.55,2,1,50,78.6,Low,Full Support,Rural,Alexandria,Employed,0,0
+CARD_00000014,131.82,0,6,200,52.6,Medium,Partial Support,Slum,Cairo,Unemployed,2,0
+CARD_00000015,132.53,0,4,150,100.0,Very Low,Full Support,Rural,Other,Employed,0,0
+CARD_00000016,186.91,0,5,150,98.2,Above Medium,Full Support,Rural,Other,Retired,1,0
+CARD_00000017,286.14,1,3,50,82.1,Medium,Full Support,Urban,Alexandria,Employed,0,0
+CARD_00000018,244.38,4,3,100,100.0,Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000019,181.05,0,5,100,63.1,Very Low,Full Support,Urban,Alexandria,Informal,1,0
+CARD_00000020,325.33,0,5,200,90.9,Very Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000021,112.77,0,4,200,84.0,Very Low,Bread Only,Slum,Giza,Retired,1,0
+CARD_00000022,181.47,3,6,150,85.3,Very Low,Full Support,Urban,Cairo,Informal,0,0
+CARD_00000023,214.86,1,3,50,100.0,Low,Full Support,Slum,Aswan,Retired,0,0
+CARD_00000024,255.23,1,4,150,94.6,Low,Full Support,Slum,Alexandria,Employed,1,0
+CARD_00000025,403.33,0,2,200,85.8,Low,Full Support,Urban,Cairo,Unemployed,2,0
+CARD_00000026,139.85,0,7,50,46.9,Above Medium,Bread Only,Urban,Other,Informal,1,0
+CARD_00000027,281.41,0,10,50,60.8,Medium,Full Support,Slum,Luxor,Retired,0,0
+CARD_00000028,316.59,0,4,200,77.5,Above Medium,Bread Only,Slum,Alexandria,Retired,0,0
+CARD_00000029,70.9,2,4,100,81.9,Very Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000030,323.4,1,3,100,57.4,Low,Partial Support,Urban,Other,Informal,0,0
+CARD_00000031,126.74,8,5,50,100.0,Low,Partial Support,Rural,Other,Informal,0,0
+CARD_00000032,79.27,5,5,150,100.0,Very Low,Bread Only,Rural,Other,Employed,0,0
+CARD_00000033,477.0,0,5,100,92.0,Very Low,Partial Support,Urban,Other,Retired,1,0
+CARD_00000034,484.53,1,2,150,81.4,Medium,Partial Support,Rural,Alexandria,Informal,1,0
+CARD_00000035,413.78,2,2,100,75.8,Medium,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000036,187.08,1,5,100,61.0,Low,Full Support,Urban,Giza,Retired,0,0
+CARD_00000037,93.95,0,2,150,81.5,Low,Bread Only,Urban,Other,Employed,0,0
+CARD_00000038,357.9,0,1,200,85.2,Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000039,248.07,0,6,100,55.2,Very Low,Full Support,Urban,Giza,Informal,3,0
+CARD_00000040,104.92,3,4,100,86.7,Low,Partial Support,Urban,Alexandria,Employed,1,0
+CARD_00000041,272.83,0,3,150,76.9,Very Low,Full Support,Urban,Cairo,Unemployed,0,0
+CARD_00000042,65.47,0,5,200,41.8,Very Low,Bread Only,Urban,Luxor,Employed,1,0
+CARD_00000043,459.19,1,5,100,62.8,Above Medium,Partial Support,Urban,Luxor,Unemployed,0,1
+CARD_00000044,166.45,0,1,100,71.7,Low,Partial Support,Slum,Cairo,Employed,0,0
+CARD_00000045,348.14,0,5,200,100.0,Medium,Bread Only,Urban,Alexandria,Unemployed,0,0
+CARD_00000046,190.27,0,7,100,91.1,Low,Full Support,Urban,Luxor,Retired,1,0
+CARD_00000047,284.03,1,5,200,53.3,Low,Full Support,Rural,Giza,Retired,1,0
+CARD_00000048,296.02,0,4,200,89.7,Low,Full Support,Slum,Cairo,Retired,0,0
+CARD_00000049,133.18,1,4,150,49.1,Very Low,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000050,486.31,0,1,50,100.0,Very Low,Partial Support,Rural,Alexandria,Employed,0,0
+CARD_00000051,398.81,1,2,200,70.6,Medium,Bread Only,Rural,Cairo,Employed,0,0
+CARD_00000052,472.77,0,5,150,78.1,Medium,Full Support,Rural,Luxor,Informal,2,0
+CARD_00000053,452.67,0,2,50,100.0,Low,Full Support,Urban,Alexandria,Employed,2,0
+CARD_00000054,319.05,2,5,100,54.3,Low,Bread Only,Rural,Giza,Informal,1,0
+CARD_00000055,464.84,0,1,50,52.1,Above Medium,Full Support,Urban,Alexandria,Informal,0,1
+CARD_00000056,89.82,0,2,200,68.3,Very Low,Full Support,Rural,Alexandria,Retired,0,0
+CARD_00000057,138.19,0,1,200,100.0,Low,Full Support,Rural,Giza,Informal,0,0
+CARD_00000058,70.35,1,2,200,49.6,Low,Bread Only,Urban,Other,Employed,0,0
+CARD_00000059,196.4,0,4,200,23.4,Medium,Partial Support,Rural,Giza,Unemployed,1,0
+CARD_00000060,224.9,1,3,200,71.0,Above Medium,Partial Support,Urban,Alexandria,Retired,0,0
+CARD_00000061,172.11,0,4,150,91.0,Low,Bread Only,Rural,Giza,Unemployed,0,0
+CARD_00000062,422.93,0,4,200,100.0,Medium,Full Support,Urban,Other,Informal,0,0
+CARD_00000063,210.54,0,7,150,70.7,Medium,Full Support,Urban,Cairo,Employed,0,0
+CARD_00000064,176.42,0,1,100,71.8,Low,Bread Only,Urban,Giza,Retired,0,0
+CARD_00000065,294.21,0,4,200,100.0,Low,Full Support,Slum,Giza,Retired,0,0
+CARD_00000066,113.42,0,6,200,42.6,Low,Partial Support,Urban,Alexandria,Retired,0,0
+CARD_00000067,410.99,0,5,50,72.2,Above Medium,Bread Only,Urban,Cairo,Employed,1,0
+CARD_00000068,83.55,2,1,100,83.8,Very Low,Partial Support,Urban,Aswan,Unemployed,0,0
+CARD_00000069,494.1,0,6,200,89.0,Medium,Partial Support,Rural,Aswan,Informal,0,0
+CARD_00000070,397.51,0,4,200,69.8,Low,Bread Only,Rural,Luxor,Employed,0,0
+CARD_00000071,139.42,1,7,100,80.7,Medium,Bread Only,Urban,Giza,Informal,1,0
+CARD_00000072,52.48,0,4,150,30.2,Low,Full Support,Urban,Giza,Retired,0,0
+CARD_00000073,416.96,0,5,200,66.8,Low,Full Support,Urban,Cairo,Informal,1,0
+CARD_00000074,368.09,1,6,50,89.1,Medium,Full Support,Urban,Other,Informal,0,0
+CARD_00000075,378.05,2,4,200,60.4,Medium,Partial Support,Urban,Aswan,Employed,0,0
+CARD_00000076,397.07,0,5,50,81.2,Medium,Full Support,Rural,Luxor,Retired,2,0
+CARD_00000077,83.32,2,1,50,88.9,Very Low,Partial Support,Urban,Cairo,Informal,0,0
+CARD_00000078,211.31,0,4,200,73.1,Medium,Full Support,Urban,Giza,Unemployed,0,0
+CARD_00000079,102.14,0,3,200,83.4,Very Low,Partial Support,Urban,Aswan,Informal,2,0
+CARD_00000080,438.4,0,1,50,60.7,Low,Full Support,Slum,Luxor,Unemployed,1,0
+CARD_00000081,330.48,3,7,100,75.9,Low,Partial Support,Slum,Alexandria,Employed,0,0
+CARD_00000082,198.9,0,2,100,92.2,Low,Partial Support,Rural,Aswan,Unemployed,1,0
+CARD_00000083,78.6,0,3,200,83.1,Low,Full Support,Urban,Luxor,Informal,1,0
+CARD_00000084,189.94,1,4,150,68.3,Above Medium,Full Support,Urban,Cairo,Unemployed,0,1
+CARD_00000085,196.33,0,3,100,84.5,Very Low,Partial Support,Urban,Alexandria,Informal,2,0
+CARD_00000086,378.32,0,7,200,94.3,Medium,Full Support,Urban,Luxor,Informal,0,0
+CARD_00000087,336.9,0,1,100,39.0,Low,Full Support,Rural,Luxor,Unemployed,1,0
+CARD_00000088,449.25,0,4,150,100.0,Very Low,Bread Only,Rural,Giza,Employed,2,0
+CARD_00000089,262.5,0,7,200,73.3,Very Low,Partial Support,Slum,Other,Informal,0,0
+CARD_00000090,103.82,0,4,150,88.5,Above Medium,Bread Only,Rural,Aswan,Unemployed,0,0
+CARD_00000091,370.96,1,6,200,100.0,Medium,Full Support,Urban,Giza,Informal,1,0
+CARD_00000092,392.35,0,3,150,52.6,Above Medium,Full Support,Rural,Alexandria,Unemployed,0,0
+CARD_00000093,302.57,0,8,100,65.8,Above Medium,Bread Only,Urban,Other,Unemployed,0,1
+CARD_00000094,396.94,2,6,100,74.2,Low,Partial Support,Urban,Luxor,Informal,0,0
+CARD_00000095,272.21,0,1,150,64.3,Low,Partial Support,Rural,Giza,Unemployed,0,0
+CARD_00000096,285.23,1,4,150,100.0,Medium,Full Support,Urban,Other,Unemployed,0,0
+CARD_00000097,242.39,0,3,150,62.9,Low,Full Support,Urban,Aswan,Unemployed,3,0
+CARD_00000098,61.44,0,3,200,68.9,Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000099,98.55,0,5,100,84.1,Low,Full Support,Rural,Cairo,Retired,1,0
+CARD_00000100,64.14,0,4,200,56.0,Low,Full Support,Rural,Giza,Informal,1,0
+CARD_00000101,336.38,0,5,100,72.1,Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000102,191.46,0,1,50,86.3,Very Low,Bread Only,Rural,Cairo,Retired,2,0
+CARD_00000103,278.86,0,4,200,73.3,Low,Full Support,Urban,Giza,Retired,0,0
+CARD_00000104,458.4,0,3,100,78.1,Low,Partial Support,Urban,Alexandria,Employed,0,0
+CARD_00000105,162.18,0,3,100,69.4,Low,Bread Only,Rural,Alexandria,Employed,0,0
+CARD_00000106,234.67,0,5,200,49.7,Low,Partial Support,Rural,Other,Informal,0,0
+CARD_00000107,390.0,0,2,200,86.4,Medium,Full Support,Slum,Giza,Informal,0,0
+CARD_00000108,152.96,0,3,100,100.0,Very Low,Partial Support,Urban,Alexandria,Retired,1,0
+CARD_00000109,84.64,1,6,200,80.4,Low,Partial Support,Rural,Luxor,Retired,0,0
+CARD_00000110,180.39,0,6,150,84.5,Medium,Partial Support,Rural,Giza,Employed,1,0
+CARD_00000111,122.55,1,5,200,93.9,Low,Partial Support,Slum,Alexandria,Retired,1,0
+CARD_00000112,468.36,0,5,200,54.6,Low,Bread Only,Urban,Other,Retired,0,0
+CARD_00000113,413.65,0,5,200,100.0,Medium,Partial Support,Rural,Cairo,Retired,0,0
+CARD_00000114,335.03,2,2,100,84.0,Low,Full Support,Rural,Cairo,Unemployed,1,0
+CARD_00000115,442.16,2,5,150,100.0,Medium,Partial Support,Urban,Luxor,Employed,1,0
+CARD_00000116,411.65,0,5,50,65.3,Medium,Full Support,Urban,Giza,Employed,0,0
+CARD_00000117,133.96,0,4,50,100.0,Medium,Bread Only,Urban,Other,Informal,0,0
+CARD_00000118,451.65,1,3,150,95.5,Low,Full Support,Rural,Alexandria,Unemployed,2,0
+CARD_00000119,292.7,1,2,150,91.1,Very Low,Full Support,Slum,Alexandria,Unemployed,0,0
+CARD_00000120,413.35,0,3,150,84.7,Low,Bread Only,Rural,Cairo,Employed,0,1
+CARD_00000121,453.24,0,3,100,75.0,Low,Partial Support,Rural,Other,Employed,0,0
+CARD_00000122,193.1,0,5,50,100.0,Low,Full Support,Rural,Luxor,Informal,0,0
+CARD_00000123,99.52,0,6,150,82.8,Low,Full Support,Urban,Cairo,Retired,2,0
+CARD_00000124,152.57,0,4,100,40.7,Low,Bread Only,Urban,Cairo,Retired,0,0
+CARD_00000125,242.2,0,3,50,57.7,Very Low,Full Support,Urban,Luxor,Employed,2,0
+CARD_00000126,418.11,0,5,200,76.3,Low,Bread Only,Urban,Giza,Informal,0,0
+CARD_00000127,437.33,1,7,100,86.2,Low,Full Support,Urban,Alexandria,Employed,0,0
+CARD_00000128,53.13,0,5,50,78.9,Medium,Partial Support,Rural,Giza,Employed,0,0
+CARD_00000129,279.84,0,3,100,100.0,Very Low,Bread Only,Urban,Other,Unemployed,0,0
+CARD_00000130,237.83,1,5,50,41.0,Low,Full Support,Urban,Aswan,Employed,0,0
+CARD_00000131,149.95,2,7,50,82.9,Above Medium,Full Support,Urban,Aswan,Employed,1,0
+CARD_00000132,103.94,0,7,200,43.6,Very Low,Full Support,Urban,Aswan,Retired,0,0
+CARD_00000133,201.93,0,3,100,95.2,Low,Partial Support,Slum,Luxor,Retired,0,0
+CARD_00000134,474.31,0,7,150,78.1,Very Low,Partial Support,Slum,Cairo,Informal,2,0
+CARD_00000135,195.44,0,4,200,88.4,Medium,Partial Support,Rural,Giza,Unemployed,0,0
+CARD_00000136,283.46,0,2,200,62.7,Low,Full Support,Urban,Alexandria,Employed,1,0
+CARD_00000137,366.36,0,5,50,100.0,Low,Full Support,Rural,Aswan,Employed,0,0
+CARD_00000138,213.63,0,3,150,100.0,Low,Full Support,Rural,Giza,Informal,0,0
+CARD_00000139,487.3,0,3,100,91.7,Medium,Full Support,Rural,Aswan,Retired,0,0
+CARD_00000140,483.1,0,3,150,77.4,Very Low,Partial Support,Urban,Aswan,Informal,0,0
+CARD_00000141,163.3,0,4,150,91.6,Very Low,Bread Only,Rural,Alexandria,Employed,1,0
+CARD_00000142,273.76,0,1,150,65.9,Medium,Partial Support,Rural,Other,Retired,0,1
+CARD_00000143,185.4,0,3,150,97.1,Low,Full Support,Rural,Other,Employed,1,0
+CARD_00000144,178.18,0,7,150,100.0,Medium,Bread Only,Rural,Other,Retired,0,0
+CARD_00000145,66.6,2,3,50,100.0,Low,Partial Support,Urban,Luxor,Informal,0,0
+CARD_00000146,324.3,0,5,50,65.4,Medium,Bread Only,Rural,Cairo,Informal,1,0
+CARD_00000147,276.21,1,2,200,87.2,Low,Partial Support,Urban,Luxor,Retired,0,0
+CARD_00000148,73.17,1,3,50,54.1,Medium,Full Support,Rural,Giza,Unemployed,1,0
+CARD_00000149,175.39,0,1,200,91.4,Above Medium,Full Support,Urban,Luxor,Informal,1,1
+CARD_00000150,458.72,0,5,200,89.0,Low,Partial Support,Urban,Giza,Retired,0,0
+CARD_00000151,157.8,0,4,100,42.6,Very Low,Full Support,Urban,Giza,Employed,0,0
+CARD_00000152,115.2,0,3,150,56.8,Low,Full Support,Rural,Cairo,Unemployed,0,0
+CARD_00000153,270.25,1,7,50,74.3,Very Low,Partial Support,Urban,Alexandria,Employed,1,0
+CARD_00000154,493.54,0,4,100,74.0,Low,Partial Support,Rural,Cairo,Unemployed,0,0
+CARD_00000155,158.92,0,7,50,55.8,Low,Partial Support,Rural,Other,Unemployed,1,0
+CARD_00000156,352.46,0,5,200,87.8,Low,Full Support,Urban,Other,Retired,0,0
+CARD_00000157,392.73,0,2,50,85.0,Low,Full Support,Urban,Luxor,Unemployed,2,0
+CARD_00000158,156.94,1,1,150,76.1,Low,Partial Support,Urban,Giza,Employed,0,0
+CARD_00000159,377.7,0,6,200,64.9,Medium,Bread Only,Slum,Aswan,Retired,0,0
+CARD_00000160,215.5,0,2,200,100.0,Very Low,Partial Support,Rural,Aswan,Informal,1,0
+CARD_00000161,334.54,4,3,100,100.0,Very Low,Bread Only,Urban,Giza,Retired,0,1
+CARD_00000162,335.09,0,3,150,70.3,Very Low,Partial Support,Urban,Cairo,Unemployed,1,0
+CARD_00000163,291.1,0,3,200,67.8,Low,Partial Support,Rural,Alexandria,Informal,1,0
+CARD_00000164,90.63,0,4,150,89.8,Low,Full Support,Slum,Cairo,Informal,0,0
+CARD_00000165,425.89,0,9,50,72.8,Low,Partial Support,Rural,Giza,Employed,0,0
+CARD_00000166,194.35,0,4,150,77.2,Low,Partial Support,Rural,Giza,Employed,1,0
+CARD_00000167,133.93,0,4,200,94.8,Medium,Partial Support,Urban,Alexandria,Informal,0,0
+CARD_00000168,68.35,0,7,100,41.8,Very Low,Full Support,Urban,Luxor,Informal,1,0
+CARD_00000169,315.9,0,7,200,100.0,Medium,Partial Support,Urban,Luxor,Informal,1,0
+CARD_00000170,354.9,0,4,150,81.5,Medium,Full Support,Urban,Alexandria,Informal,0,0
+CARD_00000171,57.46,2,3,150,71.8,Medium,Partial Support,Urban,Luxor,Retired,2,0
+CARD_00000172,280.44,0,6,200,78.2,Above Medium,Full Support,Urban,Aswan,Retired,0,0
+CARD_00000173,151.92,0,6,150,79.2,Very Low,Bread Only,Urban,Luxor,Employed,1,0
+CARD_00000174,340.33,0,1,50,45.4,Very Low,Full Support,Slum,Luxor,Employed,1,0
+CARD_00000175,128.46,4,3,200,100.0,Medium,Full Support,Rural,Luxor,Unemployed,0,1
+CARD_00000176,360.92,0,5,100,80.8,Low,Full Support,Rural,Aswan,Retired,0,0
+CARD_00000177,224.03,0,4,200,88.9,Low,Partial Support,Rural,Luxor,Retired,0,0
+CARD_00000178,471.53,3,3,50,99.0,Medium,Full Support,Urban,Other,Informal,0,0
+CARD_00000179,111.88,2,3,50,59.6,Medium,Full Support,Rural,Aswan,Employed,0,0
+CARD_00000180,203.48,1,7,50,89.5,Above Medium,Partial Support,Urban,Alexandria,Retired,0,0
+CARD_00000181,101.06,0,3,50,74.6,Above Medium,Full Support,Rural,Cairo,Employed,2,0
+CARD_00000182,466.11,0,3,50,96.9,Medium,Bread Only,Urban,Alexandria,Unemployed,0,0
+CARD_00000183,444.8,1,3,100,37.5,Low,Bread Only,Slum,Cairo,Informal,0,0
+CARD_00000184,166.07,2,6,150,78.0,Medium,Partial Support,Urban,Alexandria,Retired,0,0
+CARD_00000185,346.99,0,3,50,67.9,Very Low,Full Support,Urban,Other,Informal,3,0
+CARD_00000186,417.75,0,6,50,88.6,Low,Partial Support,Slum,Cairo,Employed,0,0
+CARD_00000187,299.84,0,2,200,89.4,Medium,Full Support,Urban,Cairo,Unemployed,0,0
+CARD_00000188,288.34,1,7,100,65.8,Low,Full Support,Rural,Giza,Unemployed,0,0
+CARD_00000189,158.83,0,4,100,65.8,Low,Full Support,Rural,Cairo,Unemployed,0,0
+CARD_00000190,91.9,0,4,150,77.8,Very Low,Bread Only,Rural,Cairo,Informal,1,0
+CARD_00000191,453.75,0,1,100,62.1,Medium,Full Support,Slum,Giza,Retired,0,1
+CARD_00000192,455.19,0,5,200,96.8,Low,Partial Support,Slum,Luxor,Informal,0,0
+CARD_00000193,334.9,0,6,200,72.6,Medium,Partial Support,Urban,Luxor,Employed,1,0
+CARD_00000194,202.56,0,1,150,21.9,Low,Full Support,Rural,Giza,Informal,2,0
+CARD_00000195,207.14,0,5,200,72.5,Medium,Full Support,Rural,Aswan,Employed,1,0
+CARD_00000196,376.68,0,5,50,59.2,Medium,Bread Only,Rural,Cairo,Informal,0,0
+CARD_00000197,453.7,0,1,50,47.4,Low,Partial Support,Urban,Cairo,Unemployed,2,0
+CARD_00000198,449.19,0,3,200,55.3,Low,Partial Support,Rural,Giza,Unemployed,0,0
+CARD_00000199,400.94,0,4,150,82.2,Low,Full Support,Slum,Giza,Retired,0,0
+CARD_00000200,338.91,0,1,100,100.0,Above Medium,Full Support,Slum,Aswan,Informal,0,1
+CARD_00000201,87.86,0,2,150,86.3,Medium,Full Support,Urban,Other,Employed,0,0
+CARD_00000202,122.73,0,4,100,67.9,Above Medium,Full Support,Urban,Luxor,Unemployed,0,0
+CARD_00000203,454.35,0,4,200,89.1,Low,Full Support,Urban,Alexandria,Informal,0,0
+CARD_00000204,322.89,0,5,200,70.8,Medium,Bread Only,Rural,Other,Unemployed,1,0
+CARD_00000205,54.14,4,5,50,66.1,Medium,Full Support,Rural,Luxor,Employed,0,1
+CARD_00000206,95.66,0,1,100,56.9,Medium,Full Support,Urban,Cairo,Unemployed,0,0
+CARD_00000207,348.58,1,4,150,45.0,Above Medium,Partial Support,Urban,Other,Unemployed,1,0
+CARD_00000208,52.28,0,3,200,72.2,Low,Partial Support,Urban,Giza,Informal,0,0
+CARD_00000209,122.36,1,3,150,83.2,Very Low,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000210,296.93,1,6,50,78.1,Medium,Partial Support,Slum,Luxor,Retired,1,0
+CARD_00000211,361.35,0,3,100,71.7,Medium,Full Support,Rural,Aswan,Informal,3,0
+CARD_00000212,343.38,0,3,100,61.1,Low,Full Support,Urban,Luxor,Unemployed,0,0
+CARD_00000213,150.92,0,2,200,92.2,Low,Full Support,Rural,Other,Employed,0,1
+CARD_00000214,370.48,0,6,100,53.7,Low,Bread Only,Urban,Cairo,Employed,1,0
+CARD_00000215,156.76,2,4,200,95.5,Low,Full Support,Slum,Alexandria,Unemployed,0,0
+CARD_00000216,196.43,1,3,50,60.0,Low,Full Support,Urban,Aswan,Employed,1,0
+CARD_00000217,385.92,3,4,100,65.0,Medium,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000218,342.33,0,5,200,50.7,Medium,Bread Only,Urban,Alexandria,Informal,0,0
+CARD_00000219,432.15,1,6,150,70.0,Low,Full Support,Rural,Aswan,Employed,0,0
+CARD_00000220,345.93,2,7,200,99.5,Low,Full Support,Rural,Aswan,Retired,1,0
+CARD_00000221,305.74,0,4,100,90.3,Low,Full Support,Rural,Luxor,Informal,0,0
+CARD_00000222,92.15,0,4,50,99.6,Very Low,Full Support,Urban,Luxor,Informal,0,0
+CARD_00000223,215.47,1,6,100,90.4,Medium,Partial Support,Urban,Alexandria,Informal,1,0
+CARD_00000224,169.34,0,3,100,57.9,Above Medium,Partial Support,Urban,Cairo,Retired,0,0
+CARD_00000225,159.8,1,4,200,73.4,Low,Full Support,Rural,Other,Informal,1,0
+CARD_00000226,487.85,0,6,150,64.4,Medium,Full Support,Urban,Other,Retired,1,0
+CARD_00000227,226.89,1,6,100,100.0,Medium,Full Support,Rural,Aswan,Retired,1,0
+CARD_00000228,451.42,0,3,150,56.1,Medium,Full Support,Slum,Cairo,Employed,0,0
+CARD_00000229,334.01,0,2,200,97.9,Very Low,Full Support,Slum,Alexandria,Employed,0,0
+CARD_00000230,407.67,0,8,150,97.9,Above Medium,Partial Support,Urban,Alexandria,Retired,1,0
+CARD_00000231,276.19,1,4,200,100.0,Low,Bread Only,Urban,Luxor,Employed,1,1
+CARD_00000232,309.61,1,4,50,71.8,Low,Bread Only,Urban,Aswan,Employed,0,1
+CARD_00000233,271.63,0,4,150,94.2,Very Low,Bread Only,Rural,Giza,Informal,0,0
+CARD_00000234,137.86,0,1,150,100.0,Low,Partial Support,Rural,Alexandria,Employed,1,0
+CARD_00000235,375.1,2,10,50,67.6,Very Low,Partial Support,Urban,Aswan,Retired,3,0
+CARD_00000236,176.35,0,6,150,49.3,Low,Full Support,Urban,Cairo,Retired,1,0
+CARD_00000237,60.94,1,1,50,42.4,Low,Partial Support,Rural,Luxor,Informal,0,1
+CARD_00000238,340.46,0,8,100,94.3,Medium,Full Support,Slum,Other,Unemployed,0,0
+CARD_00000239,129.7,0,6,200,42.3,Medium,Full Support,Urban,Cairo,Employed,0,0
+CARD_00000240,473.21,0,3,50,72.6,Low,Partial Support,Rural,Alexandria,Retired,0,0
+CARD_00000241,479.27,0,1,150,88.7,Medium,Full Support,Urban,Alexandria,Informal,0,0
+CARD_00000242,461.69,1,4,50,83.7,Medium,Full Support,Urban,Cairo,Informal,0,0
+CARD_00000243,216.57,0,5,150,88.5,Medium,Bread Only,Slum,Alexandria,Unemployed,0,1
+CARD_00000244,56.96,0,2,100,84.4,Very Low,Full Support,Rural,Aswan,Unemployed,0,0
+CARD_00000245,467.74,2,2,50,100.0,Medium,Full Support,Rural,Alexandria,Informal,1,0
+CARD_00000246,242.68,0,4,100,61.0,Above Medium,Bread Only,Urban,Luxor,Employed,0,0
+CARD_00000247,484.99,0,3,200,66.5,Medium,Partial Support,Rural,Aswan,Retired,0,0
+CARD_00000248,483.63,2,7,150,64.5,Low,Partial Support,Urban,Giza,Unemployed,0,0
+CARD_00000249,433.85,0,7,150,96.6,Low,Full Support,Urban,Alexandria,Employed,1,0
+CARD_00000250,182.5,0,3,100,98.0,Medium,Full Support,Rural,Alexandria,Unemployed,1,0
+CARD_00000251,223.29,2,7,200,89.0,Low,Bread Only,Urban,Luxor,Employed,1,0
+CARD_00000252,433.01,0,1,50,100.0,Very Low,Partial Support,Rural,Luxor,Retired,0,0
+CARD_00000253,192.61,0,2,50,56.4,Low,Partial Support,Rural,Other,Informal,1,0
+CARD_00000254,126.27,0,3,150,100.0,Medium,Full Support,Urban,Cairo,Employed,1,0
+CARD_00000255,300.56,1,3,100,100.0,Medium,Full Support,Urban,Cairo,Informal,0,0
+CARD_00000256,471.27,0,2,100,94.7,Very Low,Bread Only,Urban,Cairo,Employed,0,0
+CARD_00000257,363.21,0,1,50,100.0,Above Medium,Full Support,Urban,Luxor,Retired,0,1
+CARD_00000258,306.53,2,1,200,46.9,Low,Partial Support,Rural,Cairo,Employed,2,1
+CARD_00000259,93.73,1,3,200,69.5,Medium,Full Support,Rural,Cairo,Informal,0,0
+CARD_00000260,326.75,0,4,50,65.3,Medium,Partial Support,Urban,Giza,Informal,0,0
+CARD_00000261,495.52,0,3,50,94.4,Medium,Bread Only,Urban,Cairo,Retired,1,0
+CARD_00000262,113.04,0,5,100,59.0,Above Medium,Partial Support,Rural,Alexandria,Informal,0,0
+CARD_00000263,283.25,1,6,200,95.1,Low,Full Support,Rural,Other,Retired,1,0
+CARD_00000264,444.82,0,3,50,100.0,Medium,Partial Support,Urban,Luxor,Informal,0,0
+CARD_00000265,383.35,0,2,50,93.9,Very Low,Partial Support,Urban,Aswan,Informal,1,0
+CARD_00000266,363.66,1,3,150,85.7,Medium,Full Support,Rural,Other,Informal,0,0
+CARD_00000267,366.12,2,3,50,60.2,Medium,Bread Only,Urban,Giza,Retired,0,1
+CARD_00000268,211.77,0,3,50,63.1,Medium,Partial Support,Urban,Luxor,Employed,0,0
+CARD_00000269,182.12,1,6,200,100.0,Low,Bread Only,Rural,Luxor,Retired,0,0
+CARD_00000270,414.21,0,7,100,95.6,Medium,Partial Support,Rural,Alexandria,Employed,1,0
+CARD_00000271,414.55,1,2,200,79.2,Very Low,Full Support,Rural,Other,Retired,2,0
+CARD_00000272,440.18,0,4,100,71.6,Very Low,Full Support,Rural,Other,Unemployed,0,0
+CARD_00000273,460.96,0,3,150,39.5,Medium,Full Support,Rural,Cairo,Retired,0,0
+CARD_00000274,280.1,1,6,50,58.6,Low,Bread Only,Urban,Alexandria,Employed,2,0
+CARD_00000275,275.68,0,8,150,100.0,Medium,Partial Support,Urban,Cairo,Employed,1,0
+CARD_00000276,409.23,0,5,100,54.4,Low,Partial Support,Urban,Cairo,Unemployed,1,0
+CARD_00000277,342.48,1,4,200,83.8,Very Low,Full Support,Urban,Luxor,Informal,0,0
+CARD_00000278,365.89,1,1,200,100.0,Medium,Full Support,Rural,Other,Unemployed,1,0
+CARD_00000279,408.11,1,2,150,54.9,Low,Partial Support,Slum,Cairo,Unemployed,0,1
+CARD_00000280,450.5,1,5,100,83.7,Very Low,Full Support,Slum,Giza,Informal,0,0
+CARD_00000281,202.1,0,5,150,98.8,Medium,Full Support,Rural,Giza,Retired,0,0
+CARD_00000282,219.01,0,3,150,80.2,Low,Partial Support,Urban,Other,Employed,0,0
+CARD_00000283,92.29,0,1,50,100.0,Medium,Full Support,Urban,Giza,Unemployed,1,0
+CARD_00000284,310.23,0,1,150,46.6,Low,Full Support,Rural,Luxor,Employed,0,0
+CARD_00000285,66.17,2,4,50,100.0,Medium,Full Support,Rural,Alexandria,Informal,1,0
+CARD_00000286,259.52,0,8,50,76.5,Medium,Full Support,Rural,Aswan,Employed,0,0
+CARD_00000287,294.19,0,3,200,95.4,Medium,Bread Only,Rural,Cairo,Unemployed,2,1
+CARD_00000288,178.94,0,6,50,88.8,Very Low,Full Support,Rural,Aswan,Employed,1,0
+CARD_00000289,315.87,2,1,50,65.3,Medium,Full Support,Rural,Alexandria,Employed,1,0
+CARD_00000290,63.73,0,4,200,84.6,Medium,Full Support,Urban,Alexandria,Informal,1,0
+CARD_00000291,66.81,0,4,150,42.8,Medium,Partial Support,Rural,Luxor,Employed,2,0
+CARD_00000292,420.17,0,6,100,92.1,Low,Full Support,Slum,Giza,Employed,0,0
+CARD_00000293,212.09,0,1,100,86.0,Medium,Partial Support,Urban,Giza,Unemployed,0,0
+CARD_00000294,107.18,0,7,100,92.8,Medium,Full Support,Rural,Alexandria,Employed,1,0
+CARD_00000295,285.01,2,2,150,100.0,Very Low,Full Support,Urban,Luxor,Employed,0,0
+CARD_00000296,396.5,2,5,50,87.4,Low,Full Support,Slum,Luxor,Informal,2,0
+CARD_00000297,147.12,0,6,100,83.0,Medium,Bread Only,Urban,Other,Informal,1,0
+CARD_00000298,330.3,1,7,150,62.4,Very Low,Bread Only,Rural,Cairo,Informal,0,0
+CARD_00000299,88.41,2,5,50,65.8,Above Medium,Full Support,Urban,Giza,Informal,0,0
+CARD_00000300,73.26,1,4,200,100.0,Medium,Partial Support,Rural,Alexandria,Retired,0,0
+CARD_00000301,289.11,0,5,100,100.0,Medium,Bread Only,Urban,Other,Employed,1,0
+CARD_00000302,293.29,0,5,50,75.2,Low,Full Support,Urban,Aswan,Informal,1,0
+CARD_00000303,336.84,0,3,100,80.9,Low,Bread Only,Urban,Giza,Informal,1,0
+CARD_00000304,376.74,0,1,100,61.9,Above Medium,Full Support,Slum,Cairo,Informal,1,0
+CARD_00000305,489.13,1,4,100,100.0,Low,Bread Only,Urban,Luxor,Retired,0,0
+CARD_00000306,282.34,2,8,50,93.3,Medium,Partial Support,Urban,Alexandria,Employed,0,0
+CARD_00000307,195.33,2,3,150,100.0,Low,Bread Only,Rural,Giza,Informal,0,0
+CARD_00000308,407.83,0,2,50,62.4,Very Low,Partial Support,Rural,Aswan,Informal,1,0
+CARD_00000309,171.87,0,4,100,72.4,Very Low,Full Support,Slum,Cairo,Informal,1,0
+CARD_00000310,247.54,4,3,50,84.6,Low,Bread Only,Urban,Cairo,Employed,0,0
+CARD_00000311,85.31,1,3,200,92.9,Above Medium,Full Support,Rural,Other,Employed,2,0
+CARD_00000312,61.41,0,2,150,75.7,Low,Full Support,Urban,Giza,Employed,0,0
+CARD_00000313,483.19,2,5,50,62.5,Low,Partial Support,Urban,Aswan,Informal,0,0
+CARD_00000314,426.19,2,5,200,97.6,Low,Partial Support,Rural,Cairo,Employed,0,0
+CARD_00000315,363.19,0,4,150,94.4,Low,Bread Only,Rural,Alexandria,Employed,1,0
+CARD_00000316,234.03,0,3,200,61.7,Low,Full Support,Rural,Cairo,Informal,0,0
+CARD_00000317,127.98,0,7,150,100.0,Medium,Partial Support,Urban,Aswan,Employed,1,0
+CARD_00000318,120.4,0,4,50,100.0,Low,Partial Support,Urban,Luxor,Informal,0,0
+CARD_00000319,162.61,0,3,200,82.7,Low,Full Support,Urban,Luxor,Unemployed,0,0
+CARD_00000320,297.15,1,1,100,81.6,Very Low,Full Support,Slum,Other,Informal,0,0
+CARD_00000321,371.57,0,2,200,91.1,Above Medium,Full Support,Urban,Giza,Retired,0,1
+CARD_00000322,347.09,0,3,150,62.8,Low,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000323,175.97,0,3,50,80.6,Very Low,Bread Only,Urban,Other,Informal,0,0
+CARD_00000324,479.69,0,5,150,37.0,Medium,Partial Support,Rural,Cairo,Employed,0,0
+CARD_00000325,382.05,2,4,200,97.5,Low,Partial Support,Urban,Cairo,Employed,1,0
+CARD_00000326,299.46,0,5,200,48.8,Low,Bread Only,Slum,Luxor,Employed,0,0
+CARD_00000327,325.27,0,7,100,100.0,Low,Full Support,Urban,Other,Retired,3,0
+CARD_00000328,238.82,1,3,50,73.4,Medium,Bread Only,Slum,Luxor,Informal,0,1
+CARD_00000329,161.48,0,5,50,75.8,Very Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000330,210.19,0,2,200,67.4,Medium,Bread Only,Rural,Luxor,Retired,0,0
+CARD_00000331,391.03,0,6,50,74.2,Medium,Full Support,Slum,Alexandria,Employed,1,0
+CARD_00000332,56.48,0,5,100,100.0,Low,Bread Only,Urban,Cairo,Informal,0,0
+CARD_00000333,102.23,0,6,150,30.2,Low,Full Support,Slum,Other,Informal,0,0
+CARD_00000334,70.7,0,3,50,100.0,Low,Full Support,Urban,Alexandria,Employed,0,0
+CARD_00000335,68.33,0,2,200,86.8,Medium,Partial Support,Slum,Other,Unemployed,1,0
+CARD_00000336,434.96,2,1,150,55.9,Low,Full Support,Rural,Other,Employed,0,1
+CARD_00000337,366.65,0,2,150,58.5,Low,Partial Support,Urban,Alexandria,Retired,0,0
+CARD_00000338,263.38,0,3,100,100.0,Low,Full Support,Urban,Giza,Retired,0,0
+CARD_00000339,94.03,1,2,200,61.1,Above Medium,Partial Support,Urban,Luxor,Employed,0,0
+CARD_00000340,271.23,0,7,50,56.9,Low,Full Support,Urban,Alexandria,Unemployed,1,0
+CARD_00000341,263.06,1,2,200,100.0,Above Medium,Full Support,Urban,Cairo,Unemployed,3,1
+CARD_00000342,127.94,0,4,150,86.8,Low,Full Support,Urban,Other,Retired,0,0
+CARD_00000343,245.23,3,4,200,61.2,Very Low,Full Support,Urban,Aswan,Retired,0,0
+CARD_00000344,229.33,0,1,50,84.3,Low,Full Support,Rural,Alexandria,Employed,0,0
+CARD_00000345,327.13,0,4,50,59.5,Low,Full Support,Urban,Luxor,Informal,3,0
+CARD_00000346,335.79,0,6,100,100.0,Low,Full Support,Urban,Other,Informal,1,0
+CARD_00000347,70.39,5,4,50,100.0,Very Low,Full Support,Rural,Giza,Unemployed,0,0
+CARD_00000348,218.58,0,7,50,90.6,Above Medium,Partial Support,Urban,Cairo,Employed,0,1
+CARD_00000349,331.64,0,2,200,87.2,Medium,Bread Only,Urban,Giza,Informal,0,0
+CARD_00000350,276.41,0,4,200,100.0,Medium,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000351,435.42,1,5,150,80.0,Very Low,Partial Support,Slum,Alexandria,Employed,0,0
+CARD_00000352,346.41,0,5,100,56.4,Very Low,Partial Support,Rural,Other,Unemployed,0,0
+CARD_00000353,123.32,2,1,200,89.0,Very Low,Full Support,Urban,Alexandria,Employed,1,1
+CARD_00000354,81.76,0,5,50,100.0,Medium,Partial Support,Rural,Luxor,Retired,1,0
+CARD_00000355,339.09,0,3,150,59.7,Above Medium,Full Support,Rural,Alexandria,Employed,2,0
+CARD_00000356,61.93,0,4,200,72.8,Low,Partial Support,Rural,Cairo,Unemployed,0,0
+CARD_00000357,313.6,0,2,100,88.3,Very Low,Full Support,Rural,Aswan,Retired,0,0
+CARD_00000358,473.1,0,5,100,78.9,Low,Partial Support,Rural,Giza,Retired,0,0
+CARD_00000359,308.96,0,8,150,60.4,Low,Partial Support,Urban,Aswan,Unemployed,1,0
+CARD_00000360,224.68,1,4,150,100.0,Low,Full Support,Urban,Other,Unemployed,0,0
+CARD_00000361,339.48,0,9,150,100.0,Medium,Full Support,Urban,Alexandria,Retired,3,0
+CARD_00000362,256.21,0,3,150,83.9,Medium,Bread Only,Slum,Other,Employed,1,1
+CARD_00000363,295.53,0,3,150,61.9,Very Low,Full Support,Rural,Giza,Employed,0,0
+CARD_00000364,473.66,0,1,50,49.0,Very Low,Partial Support,Rural,Other,Informal,0,1
+CARD_00000365,223.75,0,4,50,85.2,Above Medium,Bread Only,Slum,Luxor,Employed,0,1
+CARD_00000366,482.54,0,4,200,100.0,Low,Partial Support,Urban,Aswan,Informal,1,0
+CARD_00000367,457.41,0,1,100,89.5,Very Low,Partial Support,Rural,Giza,Informal,0,0
+CARD_00000368,138.11,1,3,50,80.0,Very Low,Partial Support,Rural,Giza,Employed,0,0
+CARD_00000369,81.21,2,4,50,68.2,Very Low,Bread Only,Slum,Giza,Unemployed,1,0
+CARD_00000370,95.35,0,7,50,58.2,Low,Full Support,Slum,Cairo,Retired,1,0
+CARD_00000371,58.2,0,4,200,96.7,Medium,Full Support,Rural,Aswan,Informal,0,0
+CARD_00000372,92.5,1,3,150,98.3,Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000373,357.35,0,1,200,49.1,Low,Bread Only,Rural,Giza,Informal,0,0
+CARD_00000374,82.03,0,5,100,100.0,Medium,Partial Support,Urban,Aswan,Employed,0,0
+CARD_00000375,193.54,0,7,100,91.5,Low,Full Support,Rural,Giza,Retired,0,0
+CARD_00000376,430.19,1,4,100,100.0,Medium,Bread Only,Slum,Luxor,Unemployed,2,0
+CARD_00000377,60.47,1,4,100,53.2,Medium,Full Support,Urban,Luxor,Unemployed,0,0
+CARD_00000378,416.51,0,1,50,52.7,Very Low,Full Support,Rural,Luxor,Employed,1,0
+CARD_00000379,176.83,0,8,50,77.0,Medium,Partial Support,Urban,Alexandria,Employed,0,0
+CARD_00000380,103.17,0,4,200,90.1,Low,Full Support,Urban,Giza,Informal,1,0
+CARD_00000381,363.53,1,1,150,100.0,Above Medium,Bread Only,Urban,Alexandria,Unemployed,0,0
+CARD_00000382,333.02,0,1,100,94.1,Low,Full Support,Rural,Aswan,Unemployed,0,1
+CARD_00000383,444.86,0,2,200,75.1,Above Medium,Bread Only,Slum,Alexandria,Unemployed,0,1
+CARD_00000384,380.78,1,4,50,59.5,Medium,Partial Support,Slum,Aswan,Informal,1,0
+CARD_00000385,411.57,0,1,50,100.0,Low,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000386,176.92,1,7,150,60.7,Low,Bread Only,Slum,Aswan,Employed,0,0
+CARD_00000387,129.85,0,4,150,100.0,Above Medium,Partial Support,Rural,Other,Employed,0,0
+CARD_00000388,387.78,0,7,150,74.3,Medium,Full Support,Urban,Alexandria,Employed,2,0
+CARD_00000389,413.08,0,6,200,100.0,Very Low,Full Support,Urban,Other,Informal,0,0
+CARD_00000390,495.73,1,5,50,93.6,Medium,Bread Only,Urban,Giza,Retired,0,0
+CARD_00000391,235.68,1,7,50,77.3,Low,Full Support,Slum,Alexandria,Retired,0,0
+CARD_00000392,217.41,1,6,150,69.6,Very Low,Full Support,Rural,Giza,Retired,0,0
+CARD_00000393,399.39,0,8,100,73.2,Low,Full Support,Rural,Giza,Unemployed,1,0
+CARD_00000394,203.36,1,4,150,88.6,Low,Full Support,Urban,Aswan,Informal,0,0
+CARD_00000395,468.84,0,2,200,81.5,Medium,Partial Support,Rural,Alexandria,Retired,0,1
+CARD_00000396,436.29,0,8,150,68.1,Low,Full Support,Urban,Giza,Employed,1,0
+CARD_00000397,243.05,2,6,150,76.7,Medium,Full Support,Urban,Luxor,Employed,0,0
+CARD_00000398,387.89,0,2,200,81.6,Very Low,Full Support,Rural,Giza,Retired,0,0
+CARD_00000399,389.54,0,5,150,37.4,Low,Full Support,Urban,Luxor,Informal,1,0
+CARD_00000400,96.41,0,4,50,89.2,Low,Bread Only,Rural,Alexandria,Unemployed,2,0
+CARD_00000401,456.15,0,3,100,60.4,Low,Full Support,Urban,Other,Informal,1,0
+CARD_00000402,277.36,0,4,150,56.9,Very Low,Bread Only,Rural,Alexandria,Informal,1,1
+CARD_00000403,421.91,0,3,200,46.3,Very Low,Full Support,Urban,Other,Employed,0,0
+CARD_00000404,194.02,0,3,100,44.1,Low,Full Support,Rural,Other,Employed,0,0
+CARD_00000405,452.99,2,6,200,52.9,Low,Bread Only,Urban,Alexandria,Employed,0,0
+CARD_00000406,225.14,1,3,100,65.8,Low,Full Support,Urban,Giza,Informal,1,0
+CARD_00000407,54.88,0,3,100,100.0,Low,Partial Support,Slum,Cairo,Employed,1,0
+CARD_00000408,457.42,0,3,150,69.5,Medium,Bread Only,Urban,Giza,Unemployed,1,0
+CARD_00000409,91.08,0,5,50,83.6,Above Medium,Full Support,Rural,Giza,Retired,0,0
+CARD_00000410,193.69,0,3,150,88.0,Low,Full Support,Slum,Aswan,Informal,0,0
+CARD_00000411,477.53,0,4,200,82.6,Low,Partial Support,Urban,Aswan,Employed,1,0
+CARD_00000412,477.77,0,3,200,78.5,Very Low,Full Support,Urban,Giza,Unemployed,0,0
+CARD_00000413,308.05,0,3,100,56.1,Above Medium,Full Support,Rural,Luxor,Unemployed,0,1
+CARD_00000414,334.33,0,6,100,100.0,Very Low,Full Support,Slum,Other,Retired,1,0
+CARD_00000415,251.8,0,4,50,100.0,Low,Full Support,Slum,Aswan,Informal,0,0
+CARD_00000416,181.94,0,7,150,46.3,Low,Partial Support,Rural,Giza,Employed,0,0
+CARD_00000417,197.9,2,1,200,59.5,Low,Full Support,Rural,Cairo,Informal,2,0
+CARD_00000418,352.63,1,6,100,74.4,Very Low,Full Support,Urban,Luxor,Retired,0,0
+CARD_00000419,388.57,0,3,50,60.7,Medium,Partial Support,Slum,Alexandria,Retired,0,0
+CARD_00000420,406.21,2,4,200,90.1,Very Low,Full Support,Slum,Giza,Retired,0,0
+CARD_00000421,405.33,0,3,100,65.4,Medium,Full Support,Urban,Giza,Unemployed,0,0
+CARD_00000422,91.04,2,5,200,100.0,Very Low,Partial Support,Urban,Other,Employed,1,0
+CARD_00000423,272.49,1,3,50,100.0,Very Low,Full Support,Urban,Luxor,Retired,1,0
+CARD_00000424,75.9,0,2,50,84.3,Above Medium,Partial Support,Urban,Aswan,Retired,1,1
+CARD_00000425,297.29,0,1,200,100.0,Very Low,Bread Only,Rural,Aswan,Retired,0,0
+CARD_00000426,248.69,0,4,150,100.0,Medium,Full Support,Urban,Aswan,Unemployed,0,0
+CARD_00000427,449.47,0,9,200,68.7,Low,Partial Support,Urban,Alexandria,Informal,0,0
+CARD_00000428,207.91,1,2,100,63.7,Very Low,Full Support,Urban,Luxor,Retired,0,0
+CARD_00000429,102.68,0,6,150,81.6,Above Medium,Full Support,Slum,Luxor,Employed,2,0
+CARD_00000430,114.35,0,5,100,97.2,Low,Bread Only,Rural,Aswan,Unemployed,0,0
+CARD_00000431,392.68,1,3,200,82.8,Medium,Bread Only,Urban,Aswan,Informal,0,0
+CARD_00000432,328.2,4,3,150,48.5,Very Low,Full Support,Urban,Other,Informal,0,1
+CARD_00000433,95.51,0,2,100,63.9,Medium,Partial Support,Slum,Cairo,Unemployed,0,1
+CARD_00000434,87.85,0,4,200,78.5,Very Low,Bread Only,Rural,Cairo,Informal,3,0
+CARD_00000435,365.44,0,3,200,78.5,Low,Bread Only,Urban,Giza,Employed,2,0
+CARD_00000436,82.74,0,1,150,100.0,Medium,Partial Support,Urban,Giza,Unemployed,0,0
+CARD_00000437,419.84,2,5,200,52.3,Above Medium,Full Support,Urban,Luxor,Informal,1,1
+CARD_00000438,367.81,0,4,50,90.1,Above Medium,Full Support,Urban,Luxor,Informal,0,0
+CARD_00000439,86.61,0,7,100,100.0,Medium,Bread Only,Rural,Alexandria,Retired,0,0
+CARD_00000440,88.18,0,4,100,100.0,Medium,Full Support,Slum,Alexandria,Informal,0,0
+CARD_00000441,493.99,0,7,200,71.9,Very Low,Partial Support,Urban,Cairo,Employed,0,0
+CARD_00000442,218.42,1,4,200,89.8,Low,Full Support,Rural,Giza,Informal,2,0
+CARD_00000443,216.79,1,3,50,91.4,Low,Full Support,Urban,Cairo,Unemployed,0,0
+CARD_00000444,415.76,0,1,150,83.9,Low,Full Support,Rural,Cairo,Employed,0,0
+CARD_00000445,476.26,0,4,200,78.0,Low,Bread Only,Rural,Giza,Employed,0,0
+CARD_00000446,493.7,0,1,200,88.7,Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000447,389.02,2,3,200,29.4,Very Low,Partial Support,Urban,Other,Employed,0,0
+CARD_00000448,219.32,2,3,200,93.6,Medium,Full Support,Rural,Other,Unemployed,0,0
+CARD_00000449,87.58,0,2,100,82.5,Very Low,Full Support,Urban,Other,Employed,0,0
+CARD_00000450,399.72,0,5,200,75.6,Low,Full Support,Urban,Giza,Employed,0,0
+CARD_00000451,301.28,1,5,100,100.0,Low,Partial Support,Rural,Aswan,Retired,0,0
+CARD_00000452,240.9,0,5,200,66.5,Medium,Full Support,Slum,Aswan,Unemployed,0,0
+CARD_00000453,457.86,2,3,150,71.9,Medium,Full Support,Urban,Aswan,Unemployed,1,0
+CARD_00000454,100.04,0,4,50,100.0,Medium,Full Support,Rural,Luxor,Informal,1,0
+CARD_00000455,271.68,0,1,150,63.4,Very Low,Full Support,Urban,Alexandria,Informal,0,0
+CARD_00000456,55.11,0,3,200,69.0,Low,Bread Only,Rural,Alexandria,Informal,1,0
+CARD_00000457,260.9,0,3,200,77.1,Very Low,Bread Only,Rural,Luxor,Unemployed,0,1
+CARD_00000458,75.34,0,8,200,96.8,Low,Full Support,Slum,Cairo,Informal,1,0
+CARD_00000459,103.47,1,4,150,84.2,Low,Partial Support,Urban,Other,Employed,1,0
+CARD_00000460,102.89,0,4,200,54.1,Very Low,Bread Only,Rural,Aswan,Employed,0,0
+CARD_00000461,342.14,0,4,150,69.4,Low,Full Support,Rural,Other,Unemployed,0,0
+CARD_00000462,385.72,0,2,100,67.9,Above Medium,Bread Only,Urban,Aswan,Informal,0,0
+CARD_00000463,312.52,0,5,50,78.5,Above Medium,Bread Only,Urban,Other,Employed,2,0
+CARD_00000464,482.98,0,2,50,88.5,Low,Full Support,Urban,Cairo,Employed,0,0
+CARD_00000465,218.69,0,5,150,88.4,Very Low,Full Support,Urban,Other,Employed,1,0
+CARD_00000466,178.57,1,3,100,44.5,Very Low,Bread Only,Slum,Other,Informal,0,1
+CARD_00000467,440.87,0,4,150,100.0,Low,Partial Support,Urban,Giza,Retired,0,0
+CARD_00000468,150.62,0,6,100,85.1,Above Medium,Full Support,Urban,Other,Employed,0,0
+CARD_00000469,483.45,0,3,200,100.0,Very Low,Full Support,Rural,Giza,Retired,2,0
+CARD_00000470,55.47,1,9,100,88.9,Medium,Full Support,Urban,Alexandria,Retired,0,0
+CARD_00000471,486.45,2,4,100,100.0,Very Low,Partial Support,Rural,Luxor,Retired,0,0
+CARD_00000472,69.42,1,4,100,89.3,Above Medium,Partial Support,Urban,Other,Employed,0,0
+CARD_00000473,451.01,0,1,50,100.0,Low,Bread Only,Slum,Alexandria,Informal,0,0
+CARD_00000474,287.47,0,7,100,90.4,Medium,Full Support,Slum,Giza,Unemployed,1,0
+CARD_00000475,496.83,0,4,200,78.0,Low,Partial Support,Slum,Other,Retired,0,0
+CARD_00000476,83.21,0,4,200,100.0,Medium,Partial Support,Urban,Other,Employed,0,0
+CARD_00000477,299.23,0,4,200,97.8,Very Low,Full Support,Rural,Cairo,Unemployed,0,0
+CARD_00000478,486.19,0,3,100,91.5,Very Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000479,285.39,0,1,150,54.5,Above Medium,Bread Only,Urban,Aswan,Retired,1,0
+CARD_00000480,333.23,0,3,150,54.2,Above Medium,Bread Only,Urban,Aswan,Employed,1,0
+CARD_00000481,363.09,1,9,200,85.9,Medium,Full Support,Rural,Cairo,Informal,0,0
+CARD_00000482,254.54,0,2,50,82.9,Medium,Partial Support,Urban,Giza,Employed,0,0
+CARD_00000483,332.4,0,7,150,67.7,Medium,Full Support,Rural,Aswan,Retired,0,0
+CARD_00000484,312.94,1,2,100,82.8,Very Low,Partial Support,Urban,Aswan,Informal,0,0
+CARD_00000485,455.52,0,5,150,100.0,Low,Partial Support,Urban,Luxor,Retired,0,0
+CARD_00000486,70.45,1,1,200,93.9,Low,Partial Support,Rural,Alexandria,Informal,1,0
+CARD_00000487,176.43,0,3,50,57.2,Medium,Bread Only,Urban,Giza,Retired,0,0
+CARD_00000488,477.69,0,9,150,77.8,Low,Partial Support,Rural,Other,Unemployed,0,0
+CARD_00000489,450.62,1,6,150,63.9,Very Low,Full Support,Urban,Alexandria,Informal,0,0
+CARD_00000490,255.05,1,8,200,72.2,Low,Partial Support,Rural,Giza,Employed,0,0
+CARD_00000491,329.06,1,5,50,71.7,Medium,Full Support,Rural,Aswan,Retired,0,0
+CARD_00000492,174.82,0,5,50,70.4,Low,Full Support,Urban,Luxor,Informal,1,0
+CARD_00000493,134.65,0,5,200,54.9,Very Low,Full Support,Urban,Alexandria,Unemployed,0,0
+CARD_00000494,258.66,0,2,100,77.4,Very Low,Full Support,Rural,Aswan,Unemployed,0,0
+CARD_00000495,209.01,0,9,150,68.8,Low,Partial Support,Rural,Giza,Unemployed,0,0
+CARD_00000496,312.65,2,5,100,21.4,Low,Full Support,Urban,Alexandria,Informal,1,1
+CARD_00000497,84.98,0,1,150,100.0,Medium,Partial Support,Urban,Other,Informal,0,0
+CARD_00000498,488.48,3,4,150,100.0,Medium,Partial Support,Slum,Alexandria,Retired,1,1
+CARD_00000499,493.79,0,5,100,72.5,Medium,Full Support,Rural,Aswan,Retired,1,0

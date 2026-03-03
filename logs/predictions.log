@@ -1,0 +1,2 @@
+2026-01-16 15:54:41,901 - Prediction: customer=HIGH_RISK_001, churn_prob=0.7320, risk=High
+2026-01-16 15:54:41,948 - Batch prediction: total=2, churn_rate=100.00%, high_risk=1

@@ -1,0 +1,35 @@
+{{- if .Values.modelStorage.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "churn-prediction.fullname" . }}-model-storage
+  labels:
+    {{- include "churn-prediction.labels" . | nindent 4 }}
+spec:
+  accessModes:
+    - {{ .Values.modelStorage.accessMode }}
+  {{- if .Values.modelStorage.storageClass }}
+  storageClassName: {{ .Values.modelStorage.storageClass }}
+  {{- end }}
+  resources:
+    requests:
+      storage: {{ .Values.modelStorage.size }}
+{{- end }}
+---
+{{- if and .Values.mlflow.enabled .Values.mlflow.persistence.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "churn-prediction.fullname" . }}-mlflow
+  labels:
+    {{- include "churn-prediction.labels" . | nindent 4 }}
+spec:
+  accessModes:
+    - ReadWriteOnce
+  {{- if .Values.mlflow.persistence.storageClass }}
+  storageClassName: {{ .Values.mlflow.persistence.storageClass }}
+  {{- end }}
+  resources:
+    requests:
+      storage: {{ .Values.mlflow.persistence.size }}
+{{- end }}

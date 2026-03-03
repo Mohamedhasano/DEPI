@@ -1,0 +1,189 @@
+# Model Retraining Workflow
+# =========================
+# Scheduled model retraining and evaluation
+
+name: Model Retraining
+
+on:
+  schedule:
+    # Run weekly on Sunday at 2:00 AM UTC
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: 'Force deployment even if metrics are lower'
+        required: false
+        default: 'false'
+
+env:
+  PYTHON_VERSION: '3.10'
+  MIN_ACCURACY_THRESHOLD: 0.80
+  MIN_AUC_THRESHOLD: 0.85
+
+jobs:
+  # ================================
+  # Retrain Model
+  # ================================
+  retrain:
+    name: Retrain Model
+    runs-on: ubuntu-latest
+    
+    outputs:
+      accuracy: ${{ steps.metrics.outputs.accuracy }}
+      roc_auc: ${{ steps.metrics.outputs.roc_auc }}
+      should_deploy: ${{ steps.evaluate.outputs.should_deploy }}
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+      
+      - name: Download latest data from Azure
+        env:
+          AZURE_STORAGE_CONNECTION_STRING: ${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}
+        run: |
+          echo "Downloading latest training data..."
+          # In production, this would download from Azure Blob Storage
+          # python -c "from src.azure.blob_storage import get_blob_storage; ..."
+        continue-on-error: true
+      
+      - name: Run preprocessing
+        run: python -m src.preprocessing.pipeline
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+      
+      - name: Train model with hyperparameter tuning
+        run: |
+          python -c "
+          from src.models.train import ChurnModelTrainer
+          import pandas as pd
+          import os
+          
+          # Load data
+          train_df = pd.read_csv('data/processed/train_data.csv')
+          
+          # Get feature columns
+          exclude_cols = ['customer_id', 'churn', 'tenure_group', 'charges_category']
+          feature_cols = [col for col in train_df.columns 
+                         if col not in exclude_cols 
+                         and train_df[col].dtype in ['int64', 'float64']]
+          
+          X_train = train_df[feature_cols]
+          y_train = train_df['churn']
+          
+          # Train with tuning
+          trainer = ChurnModelTrainer()
+          trainer.train(X_train, y_train, hyperparameter_tuning=True)
+          trainer.save_model('churn_model_new.joblib')
+          
+          # Save metrics
+          import json
+          with open('training_metrics.json', 'w') as f:
+              json.dump(trainer.training_metrics, f)
+          "
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+      
+      - name: Evaluate model
+        id: metrics
+        run: |
+          python -c "
+          import json
+          with open('training_metrics.json', 'r') as f:
+              metrics = json.load(f)
+          print(f\"accuracy={metrics['accuracy']:.4f}\")
+          print(f\"roc_auc={metrics['roc_auc']:.4f}\")
+          " >> $GITHUB_OUTPUT
+        env:
+          PYTHONPATH: ${{ github.workspace }}
+      
+      - name: Check if model should be deployed
+        id: evaluate
+        run: |
+          ACCURACY=${{ steps.metrics.outputs.accuracy }}
+          AUC=${{ steps.metrics.outputs.roc_auc }}
+          FORCE=${{ github.event.inputs.force_deploy }}
+          
+          if [[ "$FORCE" == "true" ]]; then
+            echo "should_deploy=true" >> $GITHUB_OUTPUT
+          elif (( $(echo "$ACCURACY >= $MIN_ACCURACY_THRESHOLD" | bc -l) )) && \
+               (( $(echo "$AUC >= $MIN_AUC_THRESHOLD" | bc -l) )); then
+            echo "should_deploy=true" >> $GITHUB_OUTPUT
+          else
+            echo "should_deploy=false" >> $GITHUB_OUTPUT
+            echo "Model metrics below threshold. Not deploying."
+          fi
+      
+      - name: Upload model artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: trained-model
+          path: |
+            data/processed/churn_model_new.joblib
+            training_metrics.json
+
+  # ================================
+  # Deploy New Model
+  # ================================
+  deploy-model:
+    name: Deploy New Model
+    runs-on: ubuntu-latest
+    needs: retrain
+    if: needs.retrain.outputs.should_deploy == 'true'
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Download model artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: trained-model
+      
+      - name: Azure Login
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+      
+      - name: Upload model to Azure Blob Storage
+        env:
+          AZURE_STORAGE_CONNECTION_STRING: ${{ secrets.AZURE_STORAGE_CONNECTION_STRING }}
+        run: |
+          pip install azure-storage-blob
+          python -c "
+          from azure.storage.blob import BlobServiceClient
+          import os
+          from datetime import datetime
+          
+          conn_str = os.environ['AZURE_STORAGE_CONNECTION_STRING']
+          blob_service = BlobServiceClient.from_connection_string(conn_str)
+          container = blob_service.get_container_client('churn-models')
+          
+          # Upload with version
+          version = datetime.now().strftime('%Y%m%d_%H%M%S')
+          blob_name = f'churn_model_{version}.joblib'
+          
+          with open('data/processed/churn_model_new.joblib', 'rb') as f:
+              container.upload_blob(name=blob_name, data=f, overwrite=True)
+          
+          # Also update 'latest'
+          with open('data/processed/churn_model_new.joblib', 'rb') as f:
+              container.upload_blob(name='churn_model_latest.joblib', data=f, overwrite=True)
+          
+          print(f'Uploaded model: {blob_name}')
+          "
+      
+      - name: Notify success
+        run: |
+          echo "Model deployed successfully!"
+          echo "Accuracy: ${{ needs.retrain.outputs.accuracy }}"
+          echo "ROC AUC: ${{ needs.retrain.outputs.roc_auc }}"
